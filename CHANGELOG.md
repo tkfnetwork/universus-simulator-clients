@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-28
+- Tension now adds its Roman Cancel face up to your momentum, as the card rules say, instead of the token pile. Its colour abilities are played from momentum, and it ceases to exist when it leaves momentum or at the start of your turn.
+- A silenced card now shows a sleepy zzZ for the rest of the Enhance Step, the way frozen, sealed and stunned cards show theirs.
 - Fixed an issue where, when your rival played two forms or abilities in quick succession, the second one's "if" condition could be worked out differently on your screen than on theirs.
 - Fixed an issue where, if your rival's enhance ended their own attack, both players could end up able to act at once in the next response window.
 - Fixed an issue where your rival freezing, sealing or committing one of their face-down cards a second time could freeze, seal or commit a face-up copy of it on your screen instead.

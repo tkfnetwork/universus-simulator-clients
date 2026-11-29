@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-29
+- Fixed an issue where playing Thieving Goblin a second time onto the same foundation replaced the abilities it gained the first time, instead of adding to them.
 - Fixed an issue where Burning Fist's "this attack's damage cannot be greater than its printed damage" stayed in force after it was sealed, or carried over to a later play of the card.
 - Fixed an issue where an attack played again with Echo kept keyword rating raises from its first attack, such as "this attack gains Breaker: 2".
 - Fixed an issue where conceding in the second after your attack took your rival to 0 health could record the game as a loss for both players. The game now waits to see whether your rival survives: if they don't, you win; if they do, your concede goes ahead.

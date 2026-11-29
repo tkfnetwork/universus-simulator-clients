@@ -2,26 +2,26 @@
 
 Hand-delivered builds of the Universus Simulator client, one zip per platform. Download the one for your machine, unzip it anywhere, and read the section below for it: every platform blocks an unsigned download the first time in its own way, and none of them explain themselves.
 
-You will need a [tcgs.io account](https://tcgs.io?game=universus) and a deck of your own. Card art is fetched as you go, so the first run wants an internet connection.
+You will need a [tcgs.io account](https://tcgs.io?game=universus&from=client) and a deck of your own. Card art is fetched as you go, so the first run wants an internet connection.
 
 ## Downloads
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-11-29T09:15Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-11-29T09:16Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-11-29T09:16Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-11-29T09:15Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-11-29T09:56Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-11-29T09:57Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-11-29T09:57Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-11-29T09:57Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Check a download against what was built:
 
 ```
-df286065a34f4a7d2380bfd749ddfe9e2db6b21ddb2c3ca7f6a99bff8a398e88  linux.zip
-5fb3ea541e6c27bdc3700d7a2371de3e03c42c596dca3b0f2fb3c0b1c0e60ab2  macos-arm64.zip
-03233516e6625f8e0579e5c91f5d4bf3c29af8ea50eef7bd07f9dbef5831a1d3  macos-x86_64.zip
-d1bcc14942cf95f2103dc25d86c7b3366d45d3c742ed8cc764149e110544a362  windows.zip
+73a8bbcee99d6fb6aba03f7bc9d4e3b9ac94fb4237956a68d280c2a87c736a20  linux.zip
+6ebcbf8a1b3162a3aa72fe5d5dbaf2d75178e8c69106cc2237e8f70744464ad9  macos-arm64.zip
+48d566c1430c4b26a3fb22855023539aa495f8a940b71463fadb3ed4151bf6b2  macos-x86_64.zip
+ea6c1d64c578beb4bb010a1377c6051f72168cda2d2a7e6e5ca9c2eaf881c3d8  windows.zip
 ```
 
 ## What is in these builds
@@ -59,7 +59,7 @@ the one file.
 What you need to play
 ---------------------
 
-An account at https://tcgs.io?game=universus, and a deck of your own. Card art
+An account at https://tcgs.io?game=universus&from=client, and a deck of your own. Card art
 is fetched as you go, so the first run wants an internet connection.
 ```
 
@@ -118,7 +118,7 @@ going through a browser or a mail client. Nothing else to do.
 What you need to play
 ---------------------
 
-An account at https://tcgs.io?game=universus, and a deck of your own. Card art
+An account at https://tcgs.io?game=universus&from=client, and a deck of your own. Card art
 is fetched as you go, so the first run wants an internet connection.
 ```
 
@@ -144,7 +144,7 @@ the one file.
 What you need to play
 ---------------------
 
-An account at https://tcgs.io?game=universus, and a deck of your own. Card art
+An account at https://tcgs.io?game=universus&from=client, and a deck of your own. Card art
 is fetched as you go, so the first run wants an internet connection.
 ```
 

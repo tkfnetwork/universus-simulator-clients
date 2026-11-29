@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-29
+- Fixed an issue where paying a cost by committing, sealing or freezing one of your face-down foundations told your rival's game which card it was.
+- Fixed an issue where building the top card of your deck face down, adding a card to your card pool face down as a cost, or searching your deck for a card you do not reveal and putting it somewhere hidden told your rival's game which card it was.
 - Fixed an issue where unfreezing, sealing, unsealing, committing or readying one of your face-down foundations, or paying with them to cancel your rival's effect, told your rival's game which card it was.
 - Fixed an issue where an effect that readies another asset in your stage could ready a face-down card, which has no printed type.
 - Fixed an issue where committing a face-down foundation to a Stun, or to any effect that makes you commit foundations, told your rival's game which card it was.

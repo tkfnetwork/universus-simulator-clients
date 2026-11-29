@@ -6,6 +6,9 @@ The version you are running is written across the bottom of the home screen, in 
 
 ## 0.0.5
 
+### 2026-11-29
+- Fixed an issue where conceding in the second after your attack took your rival to 0 health could record the game as a loss for both players. The game now waits to see whether your rival survives: if they don't, you win; if they do, your concede goes ahead.
+
 ### 2026-11-28
 - Tension now adds its Roman Cancel face up to your momentum, as the card rules say, instead of the token pile. Its colour abilities are played from momentum, and it ceases to exist when it leaves momentum or at the start of your turn.
 - A silenced card now shows a sleepy zzZ for the rest of the Enhance Step, the way frozen, sealed and stunned cards show theirs.

@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-29
+- Fixed an issue where committing a face-down foundation to a Stun, or to any effect that makes you commit foundations, told your rival's game which card it was.
 - Fixed an issue where playing Thieving Goblin a second time onto the same foundation replaced the abilities it gained the first time, instead of adding to them.
 - Fixed an issue where Burning Fist's "this attack's damage cannot be greater than its printed damage" stayed in force after it was sealed, or carried over to a later play of the card.
 - Fixed an issue where an attack played again with Echo kept keyword rating raises from its first attack, such as "this attack gains Breaker: 2".

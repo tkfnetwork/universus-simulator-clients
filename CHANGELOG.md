@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-29
+- Fixed an issue where unfreezing, sealing, unsealing, committing or readying one of your face-down foundations, or paying with them to cancel your rival's effect, told your rival's game which card it was.
+- Fixed an issue where an effect that readies another asset in your stage could ready a face-down card, which has no printed type.
 - Fixed an issue where committing a face-down foundation to a Stun, or to any effect that makes you commit foundations, told your rival's game which card it was.
 - Fixed an issue where playing Thieving Goblin a second time onto the same foundation replaced the abilities it gained the first time, instead of adding to them.
 - Fixed an issue where Burning Fist's "this attack's damage cannot be greater than its printed damage" stayed in force after it was sealed, or carried over to a later play of the card.

@@ -6,6 +6,12 @@ The version you are running is written across the bottom of the home screen, in 
 
 ## 0.0.5
 
+### 2026-11-30
+- Fixed an issue where returning one of your face-down foundations to your hand, committing one to pay a Drive cost, or building a face-down card from your momentum or card pool told your rival's game which card it was.
+- Fixed an issue where an effect that moves one of your face-down cards into your hand, onto your deck, into your momentum or into your card pool told your rival's game which card it was.
+- Fixed an issue where an effect asking whether you could play a non-attack card as your next form told your rival's game how many non-attack cards you held, rather than only whether you held any.
+- Fixed an issue where silencing or readying one of your rival's face-down foundations named a different card in your battle log, and could pick the wrong card on your rival's screen.
+
 ### 2026-11-29
 - Fixed an issue where paying a cost by committing, sealing or freezing one of your face-down foundations told your rival's game which card it was.
 - Fixed an issue where building the top card of your deck face down, adding a card to your card pool face down as a cost, or searching your deck for a card you do not reveal and putting it somewhere hidden told your rival's game which card it was.

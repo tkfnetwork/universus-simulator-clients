@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-30
+- Fixed an issue where Yoshimitsu's response was offered in whatever window opened next after you played an ability on an asset, sometimes while that ability was still resolving, instead of right after it resolved, and could then gain nothing.
+- Fixed an issue where a foundation that gained the abilities of an identical rival foundation counted them twice, and a face-down foundation could use abilities it had gained.
 - Fixed an issue where a foundation that gained another foundation's abilities (Thieving Goblin Bolt's Blitz) did not get that card's always-on or response abilities, and your rival's game never knew about the gain.
 - Fixed an issue where Yoshimitsu's response gave your character a copy of its own response instead of the asset ability you had just played, and your rival's game never knew about the gain.
 - Fixed an issue where returning one of your rival's face-down cards to their hand with an effect that stops them playing copies of it this turn stopped a different card instead.

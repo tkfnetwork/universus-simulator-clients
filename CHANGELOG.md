@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-30
+- Fixed an issue where a foundation that gained another foundation's abilities (Thieving Goblin Bolt's Blitz) did not get that card's always-on or response abilities, and your rival's game never knew about the gain.
+- Fixed an issue where Yoshimitsu's response gave your character a copy of its own response instead of the asset ability you had just played, and your rival's game never knew about the gain.
 - Fixed an issue where returning one of your rival's face-down cards to their hand with an effect that stops them playing copies of it this turn stopped a different card instead.
 - Fixed an issue where the game could stop for both players when an effect made your rival draw during the Combat Phase and you answered that draw with a response that asked something more of them (for example Special Assignment).
 - Fixed an issue where returning one of your face-down foundations to your hand, committing one to pay a Drive cost, or building a face-down card from your momentum or card pool told your rival's game which card it was.

@@ -8,20 +8,20 @@ You will need a [tcgs.io account](https://tcgs.io?game=universus&from=client) an
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-11-30T19:57Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-11-30T19:59Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-11-30T19:59Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-11-30T19:58Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-11-30T21:27Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-11-30T21:28Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-11-30T21:28Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-11-30T21:27Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Check a download against what was built:
 
 ```
-b8d0fd35029f6e2ddfe3ffd8bcb823248eaeafff77f09d75c47c0d9cabc8fd82  linux.zip
-f6c3bc8d555d7e4d8592996397b3402b92565b826596a7d204ad0ae921c93d70  macos-arm64.zip
-7822ae94ed5ea03f1b6e45d3617ab4b01ab8f2192660820d5fa0d2a514017aee  macos-x86_64.zip
-c4f201e5ca1f05c19ee2a46116e23426d2dca89f4d386ce326c2fc8c8ed4769f  windows.zip
+eff0a008b05190b714e687328379f53363a9fdce7cf78c8bc68df1306c8512ff  linux.zip
+4c86aa3cedf229fae48493ebff52083f461867de1c7c6d521758bd9b38492ec8  macos-arm64.zip
+5f62dd89908a3f800015f791d1689753f2ddf524c046d50637f7e97297b84fae  macos-x86_64.zip
+dfd38c8dfec228e5a6512a90c6d7a3e06c536b8ebd1de3cefa424a22ffdf7171  windows.zip
 ```
 
 ## What is in these builds

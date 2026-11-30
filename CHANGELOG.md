@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-11-30
+- Fixed an issue where returning one of your rival's face-down cards to their hand with an effect that stops them playing copies of it this turn stopped a different card instead.
+- Fixed an issue where the game could stop for both players when an effect made your rival draw during the Combat Phase and you answered that draw with a response that asked something more of them (for example Special Assignment).
 - Fixed an issue where returning one of your face-down foundations to your hand, committing one to pay a Drive cost, or building a face-down card from your momentum or card pool told your rival's game which card it was.
 - Fixed an issue where an effect that moves one of your face-down cards into your hand, onto your deck, into your momentum or into your card pool told your rival's game which card it was.
 - Fixed an issue where an effect asking whether you could play a non-attack card as your next form told your rival's game how many non-attack cards you held, rather than only whether you held any.

@@ -6,6 +6,10 @@ The version you are running is written across the bottom of the home screen, in 
 
 ## 0.0.5
 
+### 2026-12-01
+- Fixed an issue where turning one of your face-down attacks in your stage face up (for example with Sergei Dragunov's enhance) discarded it on your screen but left it face down in your stage on your rival's.
+- Fixed an issue where an effect that waits to see whether your rival tried to block (Somnambulist Subdual) could be judged differently on your rival's screen once another held effect had paused the game.
+
 ### 2026-11-30
 - Fixed an issue where backing out partway through sacrificing 2 foundations instead of paying a Drive cost still sacrificed the first one, and your rival's game kept showing it in your stage.
 - Fixed an issue where Yoshimitsu's response was offered in whatever window opened next after you played an ability on an asset, sometimes while that ability was still resolving, instead of right after it resolved, and could then gain nothing.

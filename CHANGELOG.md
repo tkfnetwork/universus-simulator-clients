@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-01
+- Fixed an issue where an ability that checks something and then changes it (for example King's "If you have 10 or less health" before "Gain 1 health") could give its bonus on one player's screen and not on the other's.
+- Fixed an issue where a bonus to your next check stayed for a later check when your deck was still empty after cycling and the check failed.
 - Changed Gravity Well so that its "cards cannot be flipped" and "foundations cannot be destroyed" protect every card on the table, both players', instead of only the cards of the player who played it.
 - Fixed an issue where an effect that adds a card to your hand or the top of your deck from your hand or momentum could leave a copy of it where it was on your rival's screen.
 - Fixed an issue where a bonus to your next check (or a penalty your rival put on it) applied again when you had to re-check a block or an ability's check.

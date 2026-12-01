@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-01
+- Fixed an issue where a bonus to your next check (or a penalty your rival put on it) applied again when you had to re-check a block or an ability's check.
 - Fixed an issue where spending or using one of your face-down momentum cards could make your rival's game take a different momentum card.
 - Fixed an issue where abilities a card gained until the end of the turn (for example with Thieving Goblin Bolt or Yoshimitsu) could still be used during the start of the next turn.
 - Fixed an issue where an action your rival's game had already applied to one of your face-down cards could be applied again to a different face-down card.

@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-01
+- Changed cycling so that a discard pile of exactly 10 cards, which leaves your deck empty after cycling, makes you cycle again and lose the game, the same as running out.
 - Fixed an issue where an ability that checks something and then changes it (for example King's "If you have 10 or less health" before "Gain 1 health") could give its bonus on one player's screen and not on the other's.
 - Fixed an issue where a bonus to your next check stayed for a later check when your deck was still empty after cycling and the check failed.
 - Changed Gravity Well so that its "cards cannot be flipped" and "foundations cannot be destroyed" protect every card on the table, both players', instead of only the cards of the player who played it.

@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-01
+- Fixed an issue where an effect that counts the cards you unflipped could miss an attack that the unflip sent to your discard pile on your rival's screen.
+- Fixed an issue where your game told your rival's game the stamina of a face-down card in your stage, which also made both games wrongly report that they disagreed.
 - Fixed an issue where turning one of your face-down attacks in your stage face up (for example with Sergei Dragunov's enhance) discarded it on your screen but left it face down in your stage on your rival's.
 - Fixed an issue where an effect that waits to see whether your rival tried to block (Somnambulist Subdual) could be judged differently on your rival's screen once another held effect had paused the game.
 

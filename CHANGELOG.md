@@ -7,8 +7,9 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-01
+- Fixed an issue where committing one of your face-down foundations to pass a check or pay a cost, or adding one from your stage to your hand, momentum or card pool as a cost, told your rival's game which card it was.
 - Fixed an issue where a Form ability your card had gained from another card (for example with Thieving Goblin Bolt or Yoshimitsu) could never be played.
-- Fixed an issue where paying a cost by destroying or sacrificing one of your face-down foundations told your rival's game which card it was, and could make their game treat a different face-down card as the one that left, so a frozen card was readied on their screen.
+- Fixed an issue where destroying or sacrificing one of your face-down foundations could make your rival's game treat a different face-down card as the one that left, so a frozen card was readied on their screen.
 - Fixed an issue where the attacking player could play Keg's response from their own stage and send their own attack into their own backup.
 - Fixed an issue where an effect that counts the cards you unflipped could miss an attack that the unflip sent to your discard pile on your rival's screen.
 - Fixed an issue where your game told your rival's game the stamina of a face-down card in your stage, which also made both games wrongly report that they disagreed.

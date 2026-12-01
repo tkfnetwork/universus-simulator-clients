@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-01
+- Fixed an issue where an action your rival's game had already applied to one of your face-down cards could be applied again to a different face-down card.
 - Fixed an issue where committing one of your face-down foundations to pass a check or pay a cost, or adding one from your stage to your hand, momentum or card pool as a cost, told your rival's game which card it was.
 - Fixed an issue where a Form ability your card had gained from another card (for example with Thieving Goblin Bolt or Yoshimitsu) could never be played.
 - Fixed an issue where destroying or sacrificing one of your face-down foundations could make your rival's game treat a different face-down card as the one that left, so a frozen card was readied on their screen.

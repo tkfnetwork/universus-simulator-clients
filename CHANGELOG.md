@@ -7,6 +7,9 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where "each player draws 1 card" with both decks on their last card could end as a win for one player instead of a draw.
+- Fixed an issue where a card committed by Stun counted as committed to pay a cost (for example for Third Wielder: Fa Jin's "After you commit this card to pay a cost").
+- Fixed an issue where a card your rival added to their momentum from their removed pile also stayed in their removed pile on your screen.
 - Added draws: if both players would lose at the same moment (both at 0 health, both unable to cycle, or one of each), for example from Dark Blast's "each player loses 2 health", the game ends in a draw on both screens.
 - Changed effects that have both players do something in one sentence (for example Clash with the Bloodred's "you draw 1 card and your rival mills 1" or Bebop, Burly Brawler) to happen at the same time, as the rules say.
 - Changed running out of cards so that a player with no cards in their deck or discard pile loses the game, as the rules say.

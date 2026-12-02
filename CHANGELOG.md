@@ -7,6 +7,10 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Added draws: if both players would lose at the same moment (both at 0 health, both unable to cycle, or one of each), for example from Dark Blast's "each player loses 2 health", the game ends in a draw on both screens.
+- Changed effects that have both players do something in one sentence (for example Clash with the Bloodred's "you draw 1 card and your rival mills 1" or Bebop, Burly Brawler) to happen at the same time, as the rules say.
+- Changed running out of cards so that a player with no cards in their deck or discard pile loses the game, as the rules say.
+- Changed conceding so that it ends the game the same way as any other ending, with a short Victory or Defeat flash.
 - Fixed an issue where an effect that reads the blocking card (for example Orphanmaker's Fury's "5 minus their block modifier") could read a card that blocked an earlier attack when no card blocked this one.
 - Fixed an issue where a card you blocked with in an earlier attack could still count as your blocker in a later attack where you did not block, for "after you block with this card" effects and sealing your block.
 - Fixed an issue where a failed block made from the stage with Frenemies was removed from the game on one screen and put in the discard pile on the other.

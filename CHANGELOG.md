@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where Dedicated Artisan's "after your rival adds cards to their hand due to their effect" also counted cards your rival returned to their hand to pay a cost.
+- Fixed an issue where Godzilla, Shin Godzilla and Wrath of Godzilla ("destroyed due to your effect") could pay out on your rival's screen when your rival destroyed their own foundation.
 - Fixed an issue where "each player draws 1 card" with both decks on their last card could end as a win for one player instead of a draw.
 - Fixed an issue where a card committed by Stun counted as committed to pay a cost (for example for Third Wielder: Fa Jin's "After you commit this card to pay a cost").
 - Fixed an issue where a card your rival added to their momentum from their removed pile also stayed in their removed pile on your screen.

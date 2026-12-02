@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where a face-down card your rival sacrificed, removed or added face up to their card pool (for example the foundations Colossus Swat or Lightning Rod build face down and get rid of at the end of the turn) could show up in their discard or removed pile as a different card on your screen.
 - Fixed an issue where things done in the Start Phase (for example a card you reviewed going to your momentum) were not counted by effects that ask what happened "this turn", and where last turn's End Phase still counted as this turn until combat began.
 
 ### 2026-12-01

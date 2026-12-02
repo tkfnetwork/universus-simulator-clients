@@ -7,6 +7,9 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where Rules Stickler ("due to a non-character effect") also answered foundations your rival's character ability built.
+- Fixed an issue where a card milled before the Enhance Step (for example Nothing But a Squawking Crow) could be offered as milled "during the Enhance Step" when its response came up later in that step.
+- Fixed an issue where conceding and starting a rematch moved the game window back to the middle of the screen.
 - Fixed an issue where Dedicated Artisan's "after your rival adds cards to their hand due to their effect" also counted cards your rival returned to their hand to pay a cost.
 - Fixed an issue where Godzilla, Shin Godzilla and Wrath of Godzilla ("destroyed due to your effect") could pay out on your rival's screen when your rival destroyed their own foundation.
 - Fixed an issue where "each player draws 1 card" with both decks on their last card could end as a win for one player instead of a draw.

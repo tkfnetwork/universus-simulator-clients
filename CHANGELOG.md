@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where an attack bonus your rival's game worked out for one play of a card could be used again on your screen for a later play of the same card.
 - Fixed an issue where an attack bonus of "+X" worked out from something only its player's game knew (for example Light Lunch's "X equals the amount of health you gained") added nothing on your rival's screen, so the two screens disagreed on the attack.
 - Fixed an issue where responding to a reveal paid as a cost with Pure Dedication changed which cards the ability counted as "revealed this way" (for example with Kevin Broberg).
 - Fixed an issue where an ability that has you choose a player (for example The Joker) could apply its later effects to the wrong player after someone played a response partway through it.

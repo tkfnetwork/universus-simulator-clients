@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where responding to a reveal paid as a cost with Pure Dedication changed which cards the ability counted as "revealed this way" (for example with Kevin Broberg).
 - Fixed an issue where an ability that has you choose a player (for example The Joker) could apply its later effects to the wrong player after someone played a response partway through it.
 - Fixed an issue where your rival removing an XP card from their hand for Sung Jinwoo, E Rank Hunter could make your screen remove one of their face-down foundations instead and leave their hand a card too big.
 - Fixed an issue where your rival's game was told which card Yelena or Zeus Unlimited built face down.

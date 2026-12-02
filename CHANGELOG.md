@@ -6,6 +6,9 @@ The version you are running is written across the bottom of the home screen, in 
 
 ## 0.0.5
 
+### 2026-12-02
+- Fixed an issue where things done in the Start Phase (for example a card you reviewed going to your momentum) were not counted by effects that ask what happened "this turn", and where last turn's End Phase still counted as this turn until combat began.
+
 ### 2026-12-01
 - Changed cycling so that a discard pile of exactly 10 cards, which leaves your deck empty after cycling, makes you cycle again and lose the game, the same as running out.
 - Fixed an issue where an ability that checks something and then changes it (for example King's "If you have 10 or less health" before "Gain 1 health") could give its bonus on one player's screen and not on the other's.

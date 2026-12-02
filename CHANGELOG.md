@@ -7,6 +7,9 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where effects that happen "during the Enhance Step" still counted in the window just before the Block Step, after the Enhance Step had ended.
+- Fixed an issue where a response that waited for another window to close could be judged by the step, phase or attack at the time it opened rather than when the event happened (for example "during the Enhance Step" or "during an attack").
+- Fixed an issue where a response left waiting at the end of a turn could still be offered at the start of the next turn.
 - Fixed an issue where Rules Stickler ("due to a non-character effect") also answered foundations your rival's character ability built.
 - Fixed an issue where a card milled before the Enhance Step (for example Nothing But a Squawking Crow) could be offered as milled "during the Enhance Step" when its response came up later in that step.
 - Fixed an issue where conceding and starting a rematch moved the game window back to the middle of the screen.

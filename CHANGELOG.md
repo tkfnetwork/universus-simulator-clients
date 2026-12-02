@@ -7,6 +7,7 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where an effect that reads the blocking card (for example Orphanmaker's Fury's "5 minus their block modifier") could read a card that blocked an earlier attack when no card blocked this one.
 - Fixed an issue where a card you blocked with in an earlier attack could still count as your blocker in a later attack where you did not block, for "after you block with this card" effects and sealing your block.
 - Fixed an issue where a failed block made from the stage with Frenemies was removed from the game on one screen and put in the discard pile on the other.
 - Fixed an issue where the battle log could name the wrong card when your rival changed their block's zone (for example with Dexterous Assault).

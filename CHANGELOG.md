@@ -7,6 +7,8 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where an effect that mills twice (for example Unlimited Psycho Crusher's "Mill 2. Then mill 2.") could judge both mills by the cards of the second one.
+- Cards in the card pool now slide to their new places when a card leaves the pool, instead of jumping.
 - Fixed an issue where effects that happen "during the Enhance Step" still counted in the window just before the Block Step, after the Enhance Step had ended.
 - Fixed an issue where a response that waited for another window to close could be judged by the step, phase or attack at the time it opened rather than when the event happened (for example "during the Enhance Step" or "during an attack").
 - Fixed an issue where a response left waiting at the end of a turn could still be offered at the start of the next turn.

@@ -7,6 +7,9 @@ The version you are running is written across the bottom of the home screen, in 
 ## 0.0.5
 
 ### 2026-12-02
+- Fixed an issue where your rival removing an XP card from their hand for Sung Jinwoo, E Rank Hunter could make your screen remove one of their face-down foundations instead and leave their hand a card too big.
+- Fixed an issue where your rival's game was told which card Yelena or Zeus Unlimited built face down.
+- Fixed an issue where face-down cards removed from a card pool (for example with Interdiction) showed in the removed pile as different cards on your rival's screen.
 - Fixed an issue where a face-down card your rival sacrificed, removed or added face up to their card pool (for example the foundations Colossus Swat or Lightning Rod build face down and get rid of at the end of the turn) could show up in their discard or removed pile as a different card on your screen.
 - Fixed an issue where things done in the Start Phase (for example a card you reviewed going to your momentum) were not counted by effects that ask what happened "this turn", and where last turn's End Phase still counted as this turn until combat began.
 

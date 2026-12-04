@@ -4,6 +4,21 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.0.6
+
+Players need the same version to play each other online, so update to 0.0.6 before your next game.
+
+### 2026-12-04
+- Fixed an issue where a card in your discard pile, removed pile or momentum could glow as playable but do nothing when clicked (for example Nothing But a Squawking Crow, Galactic Monster and Roman Cancel). A glowing card now always plays when you click it.
+- Fixed an issue where Roman Cancel in your momentum needed a second click inside the momentum view. One click on the card now plays it, and its Blue form can now be played.
+- Fixed an issue where a response could not be played in a window that opened while another ability was still resolving.
+- Games now check that both players are on the same version. If not, both players are told which versions they are on instead of starting a game that could go wrong.
+- Fixed an issue where the End Turn button could be pressed while cards were still moving. It now stays off until every card has settled.
+- Fixed an issue where Exhausted Slumber ("after this foundation is stunned during a rival attack") was not offered when it was stunned.
+- Fixed an issue where a silenced card did not say so when you hovered it. The preview now lists it as silenced.
+- You can now look at your own face-down cards in your stage, card pool and momentum: hover one and the preview turns it over for you. Your rival still only sees the back.
+- Fixed an issue where a response to paying a cost (for example Steel Muscle Explosion! discarded to pay for an Enhance) was only offered after you passed. It is now offered straight away, before the ability that paid the cost finishes, as the rules say.
+
 ## 0.0.5
 
 ### 2026-12-02

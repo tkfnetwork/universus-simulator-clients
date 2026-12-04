@@ -17,6 +17,7 @@ Players need the same version to play each other online, so update to 0.0.6 befo
 - Fixed an issue where Exhausted Slumber ("after this foundation is stunned during a rival attack") was not offered when it was stunned.
 - Fixed an issue where a silenced card did not say so when you hovered it. The preview now lists it as silenced.
 - You can now look at your own face-down cards in your stage, card pool and momentum: hover one and the preview turns it over for you. Your rival still only sees the back.
+- Your momentum view now shows your face-down momentum face down, as it lies. Hover a card to peek at it.
 - Fixed an issue where a response to paying a cost (for example Steel Muscle Explosion! discarded to pay for an Enhance) was only offered after you passed. It is now offered straight away, before the ability that paid the cost finishes, as the rules say.
 
 ## 0.0.5

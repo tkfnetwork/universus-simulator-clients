@@ -4,6 +4,41 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.0.7
+
+Players need the same version to play each other online, so update to 0.0.7 before your next game.
+
+### 2026-12-06
+
+#### The window wheel
+- Added the window wheel on the left of the board. It names the window you are in (Form, Blitz, Enhance, Block and the response windows) in that step's colour, with the windows before and after it faded above and below.
+- A green ▼ on the wheel means it is your move and a red ▲ means it is your rival's. The arrow spins round when priority changes hands, and only shows when its player can play something, so it stays away during a check, while cards are moving, and when priority passes through a player with nothing to play.
+- The wheel says what is being asked under the arrow: "play a form or pass", "drag a card into your pool to block", a cost to pay, or what your rival is doing (for example "Stun: opponent to commit 2 foundations").
+- During the mulligan, the wheel tells the player going first to press Mulligan to redraw their hand, and the player going second to drag cards to their deck.
+- Windows nobody can play in are skipped, and every new attack starts the wheel at Form.
+- The wheel fades almost away while your mouse is over it, so the cards underneath stay readable.
+- Removed the status line under your hand. What it said is now on the window wheel, the phase strip in the middle of the board, or the message in the centre of the screen.
+
+#### Centre-screen messages
+- A check's result now shows as "Success" or "Failed" in the centre of the screen.
+- Centre-screen messages (for example "Your rival is reconnecting…") now sit on a dark rounded backing sized to the words, in white with a black outline.
+- Removed the "Enhance!" and "Block!" flashes. The window wheel shows these now.
+
+#### Board and prompts
+- The bonus to your next check to play a block now shows as a green number under the blue check bonus, with the same list when you hover it.
+- Prompts now name the card they are about (for example when paying a cost) instead of showing its card code.
+- Long instructions on the wheel wrap onto a second line instead of shrinking.
+
+#### Response windows
+- Fixed an issue where a response to milling a card to pay a cost was only offered once the Enhance Step closed (for example M. Bison, Writhing Evil after a Mill cost paid in the Enhance Step). It is now offered straight away, as the rules let a response window interrupt another.
+- Fixed an issue where responses to what an Enhance, Blitz or response did were only offered after both players passed its window. Speed and damage bonuses (Making Preparations, Zealot's Advance), health gained (Feast), draws (Historia Reiss, Secret Identity), mills (Leonardo, The Leader), momentum spent and destroyed cards (Smiling Death) now open their response window straight away.
+- Fixed an issue where a cost paid while answering your rival's window (for example revealing a card for Pure Dedication, or discarding Steel Muscle Explosion!) only offered its responses after that window closed.
+- Fixed an issue where health lost paying to cancel your rival's ability only offered responses to it later (for example Revelatory Speech).
+- Fixed an issue where an action played into an open window had no "after you make a check" window for its check.
+
+#### Other fixes
+- Fixed an issue where End Turn could briefly light up after a failed check, before the Combat Phase ended.
+
 ## 0.0.6
 
 Players need the same version to play each other online, so update to 0.0.6 before your next game.

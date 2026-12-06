@@ -4,6 +4,17 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.1.1
+
+A smoother arena: the coin toss and the versus intro now cost far less to draw, so slower machines keep up during the opening. Players need the same version to play each other online, so update to 0.1.1 before your next game.
+
+### 2026-12-06
+
+- The coin toss draws only the space around the coin instead of the whole screen, and stops drawing once it is put away. It looks exactly the same.
+- The versus intro no longer rebuilds and repaints both characters every frame while they hold still.
+- Switching the light beams off in Settings now saves their whole drawing cost, not just hides them.
+- The action buttons are drawn once when they settle. Only the live End Turn keeps glowing.
+
 ## 0.1.0
 
 A complete refresh of the game board: the table is now a fighting arena, with a glowing clash line, a crowd in the stands and light beams that follow whose turn it is, and every match opens with a versus intro. Players need the same version to play each other online, so update to 0.1.0 before your next game.

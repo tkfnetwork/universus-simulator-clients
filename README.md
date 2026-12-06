@@ -1,39 +1,52 @@
-# Universus Simulator: client builds
+# Universus Simulator
 
-Hand-delivered builds of the Universus Simulator client, one zip per platform. Download the one for your machine, unzip it anywhere, and read the section below for it: every platform blocks an unsigned download the first time in its own way, and none of them explain themselves.
+Gather your deck, call up a friend and fight it out. Universus Simulator is an unofficial client for playing UniVersus online, one on one, with the rules handled for you.
 
-You will need a [tcgs.io account](https://tcgs.io?game=universus&from=client) and a deck of your own. Card art is fetched as you go, so the first run wants an internet connection.
+## Why play here
+
+- **Bring your own deck.** Build it on tcgs.io and it is ready to play here.
+- **The rules run the match.** Checks, blocks, responses and every window in between are handled by the game, so you can focus on outplaying your rival.
+- **The window wheel keeps you on track.** It sits beside the board and names the window you are in, points at whoever has the next move, and says what is being asked of you, so you never have to wonder what the game is waiting for.
+- **It feels like a fight.** Every match opens with your characters squaring off in a versus intro, then plays out in an arena that reacts to every attack and every hit.
+
+## Quick start
+
+1. Download the zip for your machine from the table below.
+2. Unzip it anywhere and open the game, following the first-run note for your platform further down (every system blocks an unsigned download the first time, and none of them explain why).
+3. Sign in with your [tcgs.io account](https://tcgs.io?game=universus&from=client), pick a deck and find a rival. You both need the same version to play each other.
+
+You will need a deck of your own. Card art is fetched as you go, so the first run wants an internet connection.
 
 ## Downloads
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-12-06T01:03Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-12-06T01:05Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-12-06T01:05Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-12-06T01:04Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-12-06T10:52Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-12-06T10:53Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-12-06T10:53Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-12-06T10:52Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
-Check a download against what was built:
+Want to be sure you got the right file? Check your download against what was built:
 
 ```
-e373abe32d2dfd4252f564760f21feacc55b7e349606b24b1e420c7ca48d39cd  linux.zip
-23898ee422da012fd560d990558987301734763c16eb7197735591378385e839  macos-arm64.zip
-0765fb6acc52bbc6419071ca6c1cdd303fc09b131c8a18814fc1e14b7ce6ce67  macos-x86_64.zip
-3501e4bdef0caf19b2a013225ee43bff8578a9756f776c0247efa217ffa21b56  windows.zip
+a1fc702ac9cbc9a5fc68eb6b3b1fc225aa2b734bdad8d868a9dfe1f93d6e1458  linux.zip
+02714018548c2023684c5f7b5ae68ecc70e8a54e2c285c5c601648f0c806e505  macos-arm64.zip
+7219ef23fa1f39f7c6aa58abc9d139cc84980eef07ab6aa25d3a175057fe1fb3  macos-x86_64.zip
+c5155368afc57081d4ccb7eacbca14cb2cacfb16a3e904752b4ad6e31dbec104  windows.zip
 ```
 
-## What is in these builds
+## What is in each build
 
 | Platform | Version | Engine | Access | Channel | Relay | API | Built-in deck |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| linux | 0.0.7 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| macos-arm64 | 0.0.7 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| macos-x86_64 | 0.0.7 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| windows | 0.0.7 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| linux | 0.1.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| macos-arm64 | 0.1.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| macos-x86_64 | 0.1.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| windows | 0.1.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
 
-What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
+Curious what is new? What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
 
 An `open` build lets anyone play, signed in or not. A `restricted` build is gated by login: it wants a tcgs.io account that has been granted access to this client, and signs everyone else out. A relay of `local only` means the client looks for one on the player's own machine, so that build can only pair with somebody sitting at it; `hosted` means it reaches one over the network and needs no setup.
 

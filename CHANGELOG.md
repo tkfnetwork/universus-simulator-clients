@@ -4,6 +4,37 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.1.0
+
+A complete refresh of the game board: the table is now a fighting arena, with a glowing clash line, a crowd in the stands and light beams that follow whose turn it is, and every match opens with a versus intro. Players need the same version to play each other online, so update to 0.1.0 before your next game.
+
+### 2026-12-06
+
+#### The arena
+- The board is now a fighting arena: a dark floor with faint panels converging on a glowing clash line across the middle, and a faint ring at the centre.
+- Dim tiered stands with a crowd in the side channels sit behind barrier rails.
+- Slow light beams sweep from above the arena and follow whose turn it is. Embers drift up from the clash line, and now and then a camera flashes in the crowd. It is all kept subtle so the cards stay the focus.
+- The arena reacts to the game. An attack sends a ripple along the clash line and flares the centre ring, and damage makes the half of the player who was hit pulse warm.
+- Stages are now lit edges in their owner's colour (green for yours, red for your rival's) instead of flat boxes. The empty discard pile's box is gone.
+- The phase strip now sits on the clash line: the steps above it, the repeat bracket below.
+- Your hand is slightly bigger and lower, so it is the main thing on screen.
+
+#### Buttons and menus
+- The action buttons (End Turn, Pass, Ready, Mulligan) are redrawn to match the window wheel: angled toward the board and floating with a gentle bob. The main action is gold with a glow and sheen, and the others are dark with a lit edge.
+- Concede moved to the bottom of the battle log panel as a red button, away from End Turn so it cannot be hit by accident. Confirming it closes the log. The battle log panel is also a little wider.
+- Added a Settings menu, from the home screen and, in a game, from a gear in the battle log. It has a Light beams switch. The beams start switched off on small windows or when the game is running slowly, unless you have chosen.
+
+#### Match start
+- A new versus intro opens every match, replacing the "waiting for your rival's deck" message. Both characters face each other, a side still waiting shows its card back, and a VS stamps down once both are in. The cards then fly into their places on the board.
+- The opening coin toss has a redesigned coin: polished metal with a raised rim and a different design on each face.
+
+#### Fixes
+- Fixed an issue where picking up a card and putting it back during Form made End Turn and the wheel's arrow flicker.
+- Fixed an issue where cards already on the stage jumped sideways when new cards joined it. They now glide to their new places.
+- Fixed an issue where a card put back on the deck during Review stayed the size of a hand card.
+- Fixed an issue where conceding during the turn change let "Review" flash up over the defeat screen. The board now stops completely once the game is over.
+- Fixed an issue where, with two game windows open on one computer, hovering a card in one opened a preview in the other.
+
 ## 0.0.7
 
 Players need the same version to play each other online, so update to 0.0.7 before your next game.

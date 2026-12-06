@@ -4,6 +4,17 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.1.3
+
+Fixes for the window wheel, so it always shows the window you are really in, and for responding to a Stun. Players need the same version to play each other online, so update to 0.1.3 before your next game.
+
+### 2026-12-06
+
+- The wheel no longer leaves a finished response up after the attack has moved on to its next step. In the Block step it now says you are waiting for your opponent.
+- After you choose your blockers, the wheel stops saying it is your move and shows that you are waiting for your opponent.
+- When a response window that opened inside another one closes, the wheel stays on the outer window instead of flashing the step in between.
+- Fixed an issue where, after your rival played Stun and you committed foundations, you never got your turn to respond to the Stun in the Enhance step.
+
 ## 0.1.2
 
 A fix for the window wheel during the Form step. Players need the same version to play each other online, so update to 0.1.2 before your next game.

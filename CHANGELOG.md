@@ -4,6 +4,14 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.1.2
+
+A fix for the window wheel during the Form step. Players need the same version to play each other online, so update to 0.1.2 before your next game.
+
+### 2026-12-06
+
+- After a form you played was responded to, the wheel no longer flashes the closed response again before going back to the Form step.
+
 ## 0.1.1
 
 A smoother arena: the coin toss and the versus intro now cost far less to draw, so slower machines keep up during the opening. Players need the same version to play each other online, so update to 0.1.1 before your next game.

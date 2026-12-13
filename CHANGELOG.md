@@ -4,6 +4,43 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.0
+
+UniVersus comes to life with a ground-up rebuild of the engine. Every rule, every window and every card in Standard now runs on a brand new rules core, built step by step from the Rules Reference, steadier and lighter than ever. Around it the whole game gets a new coat of paint: arena lobby menus, an open games list, one-button matchmaking and big, bold picks and choices. Players need the same version to play each other online, so update to 0.2.0 before your next game.
+
+### 2026-12-13
+
+#### A brand new engine
+- The rules engine is rebuilt from the ground up. Checks, blocks, responses, enhances and every window in between now follow the Rules Reference step by step.
+- Every card in Standard runs on the new engine, including cards that copy, borrow or gain another card's abilities.
+- Both players' games are checked against each other move by move, so the two boards can never quietly drift apart.
+- The screen plays the game in order, one beat at a time: cards are dealt one by one, the check slams onto the checked card, and every hit lands where you can see it.
+
+#### Arena lobby menus
+- All new menus, laid out like an arena lobby: one clean panel per screen, with your active deck on show and Change deck to swap it.
+- Play now throws you into a match with the next player looking for one.
+- Host a game as Public (listed in open games and matched by Play now), Unlisted (matched by Play now or joined by code, but not listed) or Private (code only, for playing a friend).
+- The open games list fills itself in as games open and close. Click one to join, or type a friend's code at the bottom. A game shows only the host and the format, never the deck you would be facing.
+- First time in? The active deck slot shows you where to start.
+- Settings and Exit sit as small icon buttons in the corner.
+
+#### Picks, choices and the arena
+- Every pick, look, arrange and choice opens on one clean panel with big, readable text. A pick with only a few cards shows them bigger.
+- An "any amount" choice is a number stepper.
+- Rule chips under the action buttons call out what is in play, and a protected card wears a shield badge.
+- Arcade hits all round: a green burst on a passed check, the VS slam shakes the screen, and Victory and Defeat slam in in paint.
+- Each deck can have its own card back.
+- The battle log has a cleaner header with icon buttons, and you can open it during the coin toss.
+
+#### Runs on more machines
+- A new Graphics setting: Auto, Low or High. The game caps its frame rate to your screen and nearly stops drawing while it sits in the background, so it runs far cooler.
+- Menus and every pick and choice scale so text and buttons stay readable on a 1280x720 screen. The window can shrink to 800x600.
+
+#### Fixes
+- Fixed an issue where you could not concede before the mulligan.
+- Fixed an issue where conceding on the coin toss left you unable to get back to the menu.
+- Fixed an issue where foundations marked to pay a cost could stay turned sideways after your ready step, even though they were ready.
+
 ## 0.1.3
 
 Fixes for the window wheel, so it always shows the window you are really in, and for responding to a Stun. Players need the same version to play each other online, so update to 0.1.3 before your next game.

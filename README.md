@@ -1,50 +1,53 @@
 # Universus Simulator
 
-Gather your deck, call up a friend and fight it out. Universus Simulator is an unofficial client for playing UniVersus online, one on one, with the rules handled for you.
+**Pick your fighter. Build your deck. Step into the arena.**
 
-## Why play here
+Universus Simulator is an unofficial client for playing UniVersus online, one on one, with every rule handled for you. Version 0.2 is a ground-up rebuild: a brand new engine, brand new menus and a whole lot more punch.
 
-- **Bring your own deck.** Build it on tcgs.io and it is ready to play here.
-- **The rules run the match.** Checks, blocks, responses and every window in between are handled by the game, so you can focus on outplaying your rival.
-- **The window wheel keeps you on track.** It sits beside the board and names the window you are in, points at whoever has the next move, and says what is being asked of you, so you never have to wonder what the game is waiting for.
-- **It feels like a fight.** Every match opens with your characters squaring off in a versus intro, then plays out in an arena that reacts to every attack and every hit.
+## Press start
 
-## Quick start
+1. **Grab your zip** from the downloads table below.
+2. **Unzip it anywhere and launch.** Your system will try to stop the first run of an unsigned download (they all do, and none of them say why), so follow the first-run note for your platform further down.
+3. **Sign in** with your [tcgs.io account](https://tcgs.io?game=universus&from=client), pick a deck and hit **Play now**. You and your rival need the same version to fight.
 
-1. Download the zip for your machine from the table below.
-2. Unzip it anywhere and open the game, following the first-run note for your platform further down (every system blocks an unsigned download the first time, and none of them explain why).
-3. Sign in with your [tcgs.io account](https://tcgs.io?game=universus&from=client), pick a deck and find a rival. You both need the same version to play each other.
+You bring the deck: build it on tcgs.io and it is ready to fight here. Card art streams in as you play, so the first run wants an internet connection.
 
-You will need a deck of your own. Card art is fetched as you go, so the first run wants an internet connection.
+## What you get
+
+- **A brand new engine.** Every rule, every window and every card in Standard runs on a rules core rebuilt from the ground up. Checks, blocks, responses: the game handles all of it, so you can focus on outplaying your rival.
+- **One button to a fight.** Play now drops you into a match with the next challenger. Rather pick your opponent? The open games list fills itself in live. Got a friend in mind? Host a private game and send them the code.
+- **An arena that hits back.** Every match opens with your characters squaring off in a versus intro. Checks slam down, hits land, the crowd flashes, and Victory or Defeat slams in in paint.
+- **Never lose the thread.** The window wheel names the window you are in, points at whoever has the next move and says what is being asked of you.
+- **Easy on older machines.** A Low graphics setting and a capped frame rate keep modest hardware in the fight, and every menu and choice stays readable right down to 1280x720.
 
 ## Downloads
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 69 MB | 2026-12-06T17:41Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-12-06T17:42Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 73 MB | 2026-12-06T17:42Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-12-06T17:41Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 65 MB | 2026-12-13T20:07Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 67 MB | 2026-12-13T20:09Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 71 MB | 2026-12-13T20:09Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 75 MB | 2026-12-13T20:08Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Want to be sure you got the right file? Check your download against what was built:
 
 ```
-19b3e9fd3896de6e4cde5805a481ab05cfb7be0f4ca7c98d5a7bed43949debd9  linux.zip
-5176df8f1693a4a4dca2032f075f049ab5b6b1b5e103d1cb8d10a0072cdea042  macos-arm64.zip
-58bd435784f5552a57796023ec0af0e9b2278440983f2779b5148f928c590f21  macos-x86_64.zip
-2de4624e71beca9735f60304e847fefb99123dbbc9e9e3be6bb42660cf8c2013  windows.zip
+7a447d688bb498adc2a67dfa7e01ea8f49d205c97cc8c4c9cc02292e2dea0ceb  linux.zip
+99e3dfab29fcef9590f47c6ebfd73d7acb44508de527dfa889e86d5de8e31b0a  macos-arm64.zip
+dea82349dfcfe411766f714c90cbe5db796e4e9a0eecb1ff2490210c9737e2e9  macos-x86_64.zip
+1645463b357191cc5154cbbe434cb6f2b34dfc894bfece17cfc9d03b51412428  windows.zip
 ```
 
 ## What is in each build
 
 | Platform | Version | Engine | Access | Channel | Relay | API | Built-in deck |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| linux | 0.1.3 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| macos-arm64 | 0.1.3 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| macos-x86_64 | 0.1.3 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| windows | 0.1.3 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| linux | 0.2.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| macos-arm64 | 0.2.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| macos-x86_64 | 0.2.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| windows | 0.2.0 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
 
 Curious what is new? What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
 

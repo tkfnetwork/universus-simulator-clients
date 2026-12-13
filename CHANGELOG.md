@@ -4,6 +4,19 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.1
+
+Pick your format: host and matchmake in Standard or Any, plus slicker dropdowns and fixes for 0.2.0. Players need the same version to play each other online, so update to 0.2.1 before your next game.
+
+### 2026-12-13
+
+- Choose a format when you host: Standard (the official card pool, ban list and deck rules) or Any (every card the simulator can run, with no deck-building limits). Play now matches you with players in the same format, and every open game shows its format.
+- A deck that is not legal in a game's format is turned away before you join, with the reason and a pointer to Change deck. If one reaches a game by code, both players are told before the deal.
+- A deck that only Any allows can still be your active deck, and its row says "Any only" and why.
+- Dropdowns have a fresh, modern look, with the format, graphics and board choices all matching the menus.
+- Fixed an issue where the Quick match screen sat off-centre while searching for a game.
+- Fixed an issue where clicking a deck on the Decks screen no longer made it your active deck.
+
 ## 0.2.0
 
 UniVersus comes to life with a ground-up rebuild of the engine. Every rule, every window and every card in Standard now runs on a brand new rules core, built step by step from the Rules Reference, steadier and lighter than ever. Around it the whole game gets a new coat of paint: arena lobby menus, an open games list, one-button matchmaking and big, bold picks and choices. Players need the same version to play each other online, so update to 0.2.0 before your next game.

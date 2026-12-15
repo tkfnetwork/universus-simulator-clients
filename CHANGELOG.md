@@ -4,6 +4,42 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.4
+
+Core rules fixes for 0.2.3: triggers and their order, continuous effects, keywords, tokens and counters, searches, plays from other zones, transforms and the battle log. Players need the same version to play each other online, so update to 0.2.4 before your next game.
+
+### 2026-12-15
+
+- Fixed an issue where an action played from another zone with All For One, Demon Lord's or Yusuke, Team Leader's Enhance went to the discard pile when it left the card pool instead of being removed from the game.
+- Fixed an issue where an action played from another zone, such as the discard pile, did not count as a card played from outside the hand, and an action played from any zone did not count for "after you play a card with difficulty N or more" abilities.
+- Fixed an issue where an offer to play a card from another zone "as your next form" or "as your next card", such as Godzilla, Titan of Terror's, Elder Toguro's, All For One, Demon Lord's or Yusuke, Team Leader's, stayed open after you played a different card first.
+- Fixed an issue where your rival playing a form, such as a retaliate, ended your own offer to play a card "as your next form".
+- Fixed an issue where the battle log did not say a card was played from the discard pile, momentum, removed pile or another zone that is not the hand.
+- Fixed an issue where "your rival's first attack each turn" did not apply to a rival's retaliate on your own turn, such as Happy, Magical Companion's -2 speed against Rising Uppercut.
+- Fixed an issue where Magic Alarm's "your rival's first attack this turn gets -4 speed" did nothing on your own turn instead of waiting for your rival's retaliate.
+- Fixed an issue where a search of your deck and discard pile, such as Ojigi Plant Strike's or Mechazoid Onslaught's, let you take nothing while a card it asks for lay face up in your discard pile; only a search that says "up to" may now come back empty.
+- Fixed an issue where the battle log did not say that a deck was searched, so the rival never learned of a search that found nothing, and did not say when a card was put on the top or bottom of a deck or shuffled into it.
+- Fixed an issue where Zeke Yeager transformed into Zeke, Beast Titan kept drawing up to the front side's hand size of 5 instead of the back side's 6.
+- Fixed an issue where the battle log never said a card was built unless it came from the hand, so an asset or foundation built from the card pool at the End Phase, or by an effect such as Soup's or Raphael's Sai's, went unlogged.
+- Fixed an issue where paying an ability's cost asked in the game's internal terms, such as "choose 2 for SpendMomentum NumericMomentum"; it now says "spend 2 momentum", "commit 3" or "lose how much health (X)?".
+- Fixed an issue where the battle log said a momentum card spent to pay a cost was discarded; it now says it was spent from momentum.
+- Fixed an issue where the battle log did not say that a card removed, destroyed or revealed was paying a cost, and said a card destroyed to pay a cost was discarded.
+- Fixed an issue where a foundation turned face down and then face up again in the same turn could not play its [Once per turn] ability again, such as The Lethality of Levi Ackerman's Enhance.
+- Fixed an issue where the battle log named a transformed card's new side only as "card", such as Zeke Yeager transforming into Zeke, Beast Titan.
+- Fixed an issue where effects of both players waiting for the same moment, such as the start of the End Phase, ran in the order they were made instead of the turn player's first, and a player with two of them due at once was not asked which to do first.
+- Fixed an issue where Micro-Oxygen Beam's "Remove up to 2 counters from your character" could only take counters of one kind; it now asks how many of each kind to remove.
+- Fixed an issue where "at the start of your turn" abilities did not happen on the first player's first turn, such as Hange Zoe's Wall counter, and where an ability that happens by itself, rather than being played, was skipped while its card was committed, such as Mothra, Giant Moth Monster's discard at the start of your End Phase.
+- Fixed an issue where an unused "next attack", "next check" or "you may play" effect lasted into later turns instead of ending with the turn it was made in, such as Twisted Reflection's -1 to your rival's next check and its Power token carrying over to your rival's own turn, or Fortune's Favor's +1 to your next check waiting for your own turn.
+- Fixed an issue where a Roman Cancel token removed at the start of your turn did not count as a card you removed, so "after you remove 1 or more cards" abilities and "removed this turn" counts missed it.
+- Fixed an issue where a continuous effect that started after an attack's damage or speed was changed to a number or doubled was applied before that change, such as Faultless Defense played as a block after Referee Juri changed the damage to 4 (now 3, not 4).
+- Fixed an issue where a hand size that became a number, such as Itsuka Kendo's 8, ignored a continuous hand size bonus from a card that entered the stage after it, such as Lacrima Crystal's +1.
+- Fixed an issue where a rival's "Failing that check does not end the Combat Phase" still applied to a check their effects cannot modify, such as the check to play Young and Free, and was used up by it.
+- Fixed an issue where the [Card Pool] continuous abilities of Chain Punch: Sheath and Reverse Narcissus also worked from the stage.
+- Fixed an issue where a keyword an attack gained or lost lasted only until the attack resolved instead of the rest of the turn, so Armored Titan Rush blocked by Raise Walls ("blocked attack loses Shift") could still be built transformed at the End Phase.
+- Fixed an issue where an effect that raises a keyword rating could not be played on an attack with two instances of that keyword, such as Fueled by Tragedy's Blitz on a Powerful attack under Heihachi Mishima; you now choose which instance to raise.
+- Fixed an issue where a sealed card kept its keyword abilities, such as Cammy, Covert Chameleon staying Elusive after Infiltrating Xhorhas sealed it.
+- Fixed an issue where an ability that needs an attack of a symbol could not be played on an attack with that symbol attuned, such as Scary Lucy's Enhance on Beast Soul.
+
 ## 0.2.3
 
 Core rules fixes for 0.2.2: blocking, Retaliate, Unique, game end, cycling and the battle log. Players need the same version to play each other online, so update to 0.2.3 before your next game.

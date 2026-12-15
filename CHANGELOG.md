@@ -4,6 +4,59 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.2
+
+Over 40 fixes for 0.2.1: card rules, the battle log, reconnecting, and choosing the order of your own effects. Players need the same version to play each other online, so update to 0.2.2 before your next game.
+
+### 2026-12-14
+
+- Fixed an issue where a card you may play as a Form from outside your hand, such as Galactic Monster from your removed pile, was not highlighted and could not be clicked or dragged to play it.
+- Fixed an issue where a backup destroyed by attack damage, such as Mechazoid, could not use its "after this card is destroyed" response.
+- Fixed an issue where a card discarded by a check, such as Extra Cheese, Wolf's Ferocity or Brotherly Love, did not offer its "after this card enters your discard pile from your hand or deck" response.
+- Fixed an issue where, after a retaliate, the player defending it got the first chance to play Enhance abilities; the retaliating attacker now goes first.
+- Fixed an issue where, after the first player revealed their hand for a second mulligan and then kept it, their rival could keep seeing those cards for the rest of the game.
+- Fixed an issue where searching your deck and discard pile (or removed pile), such as with Annie, Female Titan, Mechazoid Onslaught, Ojigi Plant Strike or Rose Whip Barrage, did not shuffle your deck when you took a card from a pile or found nothing.
+- Fixed an issue where you could see the card Gathering Energy removed face down, though its text says you cannot look at it.
+- Fixed an issue where Ready and Mulligan could be pressed while your opening hand was still being dealt.
+- Fixed an issue where the pass button could be pressed while a card it concerns was still moving into place, including after reconnecting.
+- Fixed an issue where the window wheel blinked off and back when your own ability opened a response window during the Enhance Step.
+- Fixed an issue where a second copy of your character, such as Kenny Ackerman, The Ripper, in your card pool or attached to your character, gave its continuous abilities again, for example doubling the +1 speed and +1 damage to your Ranged and Weapon attacks.
+- Fixed an issue where a foundation built by "build the next foundation you play this turn" (such as from Horseback Charge, River of Light or Wings of Fury) did not count as built, so responses like Whip-Cracking Warrior's Quest counter, Fungus Among Us's Mushroom counter and Caught Misbehaving's "after your rival builds a foundation" were never offered.
+- Fixed an issue where a rival who lost their connection and never came back sent you to the menu: you now win the game, and the player whose connection was lost for good sees the defeat and why.
+- Fixed an issue where searching your deck (such as with Torbalan) showed every card in it and refused a card that did not match with a confusing error; the search now offers only the cards it can find, and a refused answer gives one plain reason.
+- Fixed an issue where a search that put the found card back on top of your deck (such as Torbalan) could stop the game.
+- Fixed an issue where, once your starting character transformed (such as Annie Leonhart, Awakened into Female Titan, Finale), another copy of it could no longer be built and attached to it.
+- Fixed an issue where Igris entered your stage ready instead of committed when Beast Titan or The Beast Titan's Call built Chivalrous Charge transformed.
+- Fixed an issue where an effect that waits for "the start of the End Phase", such as Mitchell Cimino returning the momentum you spent, waited for your own End Phase instead of the End Phase of the turn it was made in.
+- Fixed an issue where Loot Box used during your rival's attack kept its card until the end of your own next Combat Phase instead of returning it at the end of that one.
+- Fixed an issue where the window wheel briefly switched to the step's name, or disappeared, and then came back while a response window was still open.
+- Fixed an issue where a card in your stage that you picked to pay a commit cost stayed drawn upright even though it was committed.
+- Fixed an issue where the attack arrow could bow out past the edge of the board, behind the cards there, instead of curving toward the middle.
+- Putting cards back in any order is easier: drag a card and the others slide aside to make room, or click the cards in the order you want them (click a numbered card again to take its number away).
+- Fixed an issue where an attack dropped into your card pool jumped back to your hand while you chose its target (your rival's character or a backup); it now stays in the pool, and Cancel returns it to your hand.
+- Fixed an issue where the list of what changed a card could cover the card's large preview instead of sitting beside it, including after resizing the window.
+- When a card gains an ability from another card (for example with Himiko Toga (IV), Thieving Goblin Bolt or Yoshimitsu), its notes now name the ability, the card it came from and what it does. The note goes away when the ability does.
+- Fixed an issue where Stealing Quirks let you choose which of your rival's momentum they spent; your rival now chooses it.
+- Fixed an issue where cards returned by Waylay could come back to momentum face up even if they had been face down.
+- Fixed an issue where passing with no playable form did not say that your hand would be revealed before the discard.
+- Fixed an issue where the battle log never said how much health was left after an attack hit you or your rival.
+- Fixed an issue where an attack hitting a backup did not say its remaining stamina or that it was destroyed.
+- Fixed an issue where a card both players had seen showed as "a card" in the log once it was returned to the hand or sent to momentum.
+- Fixed an issue where the battle log did not mention health lost to effects, reduced maximum health, revealed cards, Stun, attacks switched to the character or another backup, momentum held face down, or a dropped attack.
+- Fixed an issue where the "Your rival is reconnecting" notice disappeared while your rival was still away.
+- Fixed an issue where your rival leaving after the game ended sent you back to the menu instead of keeping the result screen.
+- Fixed an issue where the banner for a check that could still be responded to showed 0 instead of the value and difficulty of the check.
+- Fixed an issue where a hand revealed by passing with no playable form stayed known to your rival after the pass, so its cards could show up by name in later choices.
+- Fixed an issue where "After you block with this card" abilities and Breaker (such as Redirecting Push and High-Speed Slice) were offered only after the attack became blocked, instead of as the block is played.
+- Fixed an issue where a "choose an option not chosen this attack" question could leave you with an empty list and stop the game.
+- Fixed an issue where a card choice that offered fewer cards than it asked for could never be confirmed.
+- Fixed an issue where a question that could not be answered stayed open with no message; you are now told.
+- Fixed an issue where yes or no questions were titled "yes or no" instead of the card text that asks them.
+- Fixed an issue where the waiting player saw an unclear line while their rival chose which momentum to spend.
+- Fixed an issue where several of your automatic "after" effects happening at the same time always resolved in a fixed order; you now choose their order, the active player first.
+- Fixed an issue where Dagger, Dagger, Dagger could stop the game when you chose to add a card from your momentum and had no Dagger card there; it now adds as many matching cards as you have, even none.
+- Fixed an issue where the window wheel briefly flashed "Costs Paid Response" when your rival was asked a question after paying for an ability.
+
 ## 0.2.1
 
 Pick your format: host and matchmake in Standard or Any, plus slicker dropdowns and fixes for 0.2.0. Players need the same version to play each other online, so update to 0.2.1 before your next game.

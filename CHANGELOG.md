@@ -4,6 +4,35 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.3
+
+Core rules fixes for 0.2.2: blocking, Retaliate, Unique, game end, cycling and the battle log. Players need the same version to play each other online, so update to 0.2.3 before your next game.
+
+### 2026-12-15
+
+- Fixed an issue where the battle log never said health a player paid as a cost, such as the 1 health Paying the Cost's Enhance takes.
+- Fixed an issue where a hit that took a player below 0 health showed a negative number on the health badge and in the battle log; both now stop at 0.
+- Fixed an issue where the battle log said the loser "left the game" when a card's effect won it; it now names the card that won.
+- Fixed an issue where a game could carry on resolving an ability after a player won or lost partway through it.
+- Fixed an issue where a player at 0 health could still be offered a response before losing.
+- Fixed an issue where a character put into the stage by an effect could be seen there before it went to the discard pile.
+- Fixed an issue where a foundation Secretary of Defense sealed again at the beginning of the next turn showed as unsealed on both screens, and its seal was written in the battle log before that turn began.
+- Fixed an issue where Unique did not count a printing of the same card without Unique as a copy, so a Deforester or Good & Evil could stay beside its Unique printing.
+- Fixed an issue where a sealed card still counted as Unique.
+- Fixed an issue where the battle log said a sacrificed card was discarded; it now says it was sacrificed, and for Unique says why.
+- Fixed an issue where a retaliate with a Blitz, such as Rising Uppercut given Tension by Sol Badguy, never offered that Blitz to the retaliating player.
+- Fixed an issue where Sol Badguy's "your first attack each turn" did not count a retaliate as the retaliating player's first attack.
+- Fixed an issue where a rival's retaliate counted as one of your attacks, so Double Sword Style missed your second attack and Military Tactics triggered on their second.
+- Fixed an issue where, during a rival's retaliate, the wheel asked the wrong player to choose a blocker.
+- Fixed an issue where playing your retaliate did not flash "Retaliate!" as it did in 0.1.
+- Fixed an issue where an attack kept in momentum at the End Phase could still be read by the rival, though momentum is face down and private.
+- Fixed an issue where a block whose zone was changed in answer to playing it (Dexterous Assault, Vagrant Truthseeker) was announced, logged and answered as the block status it had before the change.
+- Fixed an issue where Mothra, Divine Moth could make an attack that cannot be blocked, such as Burning Fist, completely blocked.
+- Fixed an issue where Acidic Clutches lowered the attack's speed when you tried to block with it but the block still checked against the old speed.
+- Fixed an issue where a block that stopped fitting the attack's zone while it was being played still partially blocked it; it is now discarded and the attack is not blocked.
+- Fixed an issue where the block badge on a card you may block with through Gunslinger's Focus showed no block instead of the +2 mid block it plays as.
+- Fixed an issue where a Draw Step that drew the last card of the deck started the Combat Phase before the deck cycled.
+
 ## 0.2.2
 
 Over 40 fixes for 0.2.1: card rules, the battle log, reconnecting, and choosing the order of your own effects. Players need the same version to play each other online, so update to 0.2.2 before your next game.

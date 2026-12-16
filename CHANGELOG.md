@@ -4,6 +4,21 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.5
+
+Core rules fixes for 0.2.4: game end and reconnects, play restrictions, the stage and build triggers. Players need the same version to play each other online, so update to 0.2.5 before your next game.
+
+### 2026-12-15
+
+- Fixed an issue where a card an effect kept you from playing was refused with the wrong reason: The Final Slash said "Cannot play attacks!" while your rival had too much health, and a card locked by name, such as one chosen with Psychic Spirit Glass, said "Cannot play foundations!" or "Cannot play attacks!" instead of naming the card; a block refused that way now names the card too.
+- Fixed an issue where the Concede confirmation stayed open over the result when the game ended another way, such as your rival conceding first.
+- Fixed an issue where clicking or dragging while the game was reconnecting closed a pick you were making, such as the order of cards to put back, and opened it again from the start.
+- Fixed an issue where a concede confirmed while the game was reconnecting was lost; it now goes as soon as the game is back.
+- Fixed an issue where Anti-Mutant Neutralizer's "After you build this asset during the Combat Phase" response was offered when it was built at the End Phase.
+- Fixed an issue where Rivals in Battle's "After you gain 1 or more momentum during the Combat Phase" response was offered when an attack went to the momentum at the End Phase.
+- Fixed an issue where Steady and Gentle flipped itself, took 2 health and drew 2 cards each time it was built, even with fewer than 3 copies of it in your stage.
+- Fixed an issue where a card your rival drew right after their deck cycled in the Draw Step could be missing from their hand on your screen.
+
 ## 0.2.4
 
 Core rules fixes for 0.2.3: triggers and their order, continuous effects, keywords, tokens and counters, searches, plays from other zones, transforms and the battle log. Players need the same version to play each other online, so update to 0.2.4 before your next game.

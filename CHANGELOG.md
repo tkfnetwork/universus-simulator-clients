@@ -4,6 +4,14 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.7
+
+Fixes for 0.2.6: when several effects happen together, each one's results can now be answered before the next one runs. Players need the same version to play each other online, so update to 0.2.7 before your next game.
+
+### 2026-12-17
+
+- Fixed an issue where, when several "at the start of" or "after this attack resolves" effects happened together, such as Mothra, Giant Moth Monster's discard and Eri's ready at the start of your End Phase, responses to what the first one did could only be played after all of them had run; now each one's results can be answered before the next one happens.
+
 ## 0.2.6
 
 Fixes for 0.2.5: reconnects (no answers while your own connection is down), first-attack and keyword rating cards, responses to leaving play and to failed checks, continuous effects, and the card preview notes. Players need the same version to play each other online, so update to 0.2.6 before your next game.

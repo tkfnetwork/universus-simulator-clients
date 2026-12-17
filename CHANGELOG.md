@@ -4,6 +4,24 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.6
+
+Fixes for 0.2.5: reconnects (no answers while your own connection is down), first-attack and keyword rating cards, responses to leaving play and to failed checks, continuous effects, and the card preview notes. Players need the same version to play each other online, so update to 0.2.6 before your next game.
+
+### 2026-12-16
+
+- Fixed an issue where you could answer while your own connection was down and the answer only arrived once you were back; now the board says you are reconnecting and the question waits for you.
+- Fixed an issue where Undercover Infiltration's and Hiding Out's "If this is the first attack you have played this turn" counted an attack an effect put in your card pool without it being played, so your first played attack missed the bonus.
+- Fixed an issue where a card discarded after failing the check to play it did not count as entering your discard pile, so responses and counts that read cards entering the discard pile missed it.
+- Fixed an issue where a continuous effect that stopped and started again during an attack, such as Sword Skills committed and then readied, was undone by a change made while it was off, such as Referee Juri's "Change this attack's damage to 4", instead of applying on top of it.
+- Fixed an issue where the notes beside a large card preview could run off the screen or over the card on a narrow window, or when the card had many counters; the counter and attack badges now shrink to fit beside it.
+- Fixed an issue where clicking a card in a pile you were browsing that had nothing to play gave no sign; the viewer now says so.
+- Fixed an issue where a keyword rating changed by Cute Baby #202 or Gas Propellant stayed changed into the next turn on a card kept in the card pool, such as by Juvia Lockser, Rain Woman, instead of ending with the turn.
+- Fixed an issue where dropping an action on the card pool when none of its abilities could be played then sent it back to the hand without saying why; it now names the reason.
+- Fixed an issue where High-Orc Soldier's "After you remove this card from your stage, gain 2 health" and The Colossus Titan's "After this card leaves your stage, draw 1 card" were never offered, because the card turns back to its front side as it leaves.
+- Fixed an issue where an attack on a backup whose damage fell below 0 did not count as dealing no damage, so "after this attack deals no damage" responses such as Heat's and Rip Apart's missed it.
+- Fixed an issue where Erza Scarlet, Fairy Queen's "Your attack gains Echo or Stun: 2 if it has the same name as the removed card" always gave Echo, even when the attack did not share the removed card's name; you now choose Echo or Stun: 2, and only when the names match.
+
 ## 0.2.5
 
 Core rules fixes for 0.2.4: game end and reconnects, play restrictions, the stage and build triggers. Players need the same version to play each other online, so update to 0.2.5 before your next game.

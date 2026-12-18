@@ -4,6 +4,27 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.8
+
+Fixes for 0.2.7: card counts, "you may" choices, block limits, backups and the game log. Players need the same version to play each other online, so update to 0.2.8 before your next game.
+
+### 2026-12-18
+
+- Fixed an issue where Desperate Tactics was offered after your rival played Vax'ildan, Cunning Thief's Enhance against your Ranged or Weapon attack, though its -1 speed is only ever on your rival's own attack.
+- Fixed an issue where Erza Scarlet, Fairy Queen's, Finding Strength's and Rallied Assault's "for each ... this way" counted only the cards you milled or removed, leaving out the ones your rival milled or that were removed from your rival's card pool.
+- Fixed an issue where a "draw 1 card for each" effect that emptied your deck partway, such as World's Weakest Hunter's, counted again after the cycle, so the cards the cycle removed made it draw too many.
+- Fixed an issue where an ability with a list of options counted as doing every option, not just the one chosen, so a response such as Keeping Alert's "After your rival plays a non-character ability that draws any number of cards" was offered after Hunt for K'ranch's "They discard 1 card" was chosen.
+- Fixed an issue where "You may ... If you do" was offered when you could not do all of it, such as Drawing Power's "You may sacrifice 2 Power tokens" with 1 Power token, so saying yes paid what you had for nothing; now you are not asked and the "otherwise" part happens, as Meteor Raid's +5 damage does when your rival's hand is empty.
+- Fixed an issue where the player choosing an option of their rival's card, such as Hunt for K'ranch's "Your rival chooses 1", was shown the card's own words "Your rival chooses 1 -" as the question; it now says it is their rival's card, and printed lines no longer end in a dash.
+- Fixed an issue where Rando's Spirit Gun let Sung Jinwoo play a once per turn skill from his skill tree a second time, though it only reaches abilities printed on your character.
+- Fixed an issue where The Dog's "your next check gets +4 instead" also applied to a check an effect made you make; like the +1 it replaces, it is for your next check to play a card.
+- Fixed an issue where Swooping In's "cannot be blocked by cards with a block modifier of +3 or greater" and Intimidating Command's "only be blocked by cards with a block modifier of +2 or greater" read a block's printed block modifier, so a block raised or lowered by an effect such as Fathom-Blade Binding's "block modifiers get +1" was allowed or refused by the wrong number.
+- Fixed an issue where a backup turned face down and then face up again, such as by Spectre Scepter and then Reani, kept the stamina it had lost; turning a card over refreshes it, so it is back at its full stamina.
+- Fixed an issue where a copy of your starting character attached to it, such as a second Mt. Lady (III) built at the End Phase, was drawn in the stage row like any other card; it now lies tucked under your character on both screens.
+- Fixed an issue where the game log named a transformed card by its front once it left play, so The Cart Titan destroyed by an attack was said as "Cart Titan Attacks! takes 4 damage and is destroyed"; every line now names the side the card showed.
+- Fixed an issue where the game log said "Your rival plays a Response ability of a card" when a card such as Desperate Plea or Hiding Out was turned face down to pay for its own ability; the card was face up when it was played, so both players now see its name.
+- Fixed an issue where the game log said an attack on a backup as "attacks your The Cart Titan"; it now reads "attacks The Cart Titan, your backup", and a card whose name starts with "The" or "A" is said as "The Cart Titan (yours)".
+
 ## 0.2.7
 
 Fixes for 0.2.6: when several effects happen together, each one's results can now be answered before the next one runs. Players need the same version to play each other online, so update to 0.2.7 before your next game.

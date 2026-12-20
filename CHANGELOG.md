@@ -4,6 +4,46 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.9
+
+The game comes alive: cards fly, land and hit with weight, the board breathes, and a new Animation speed setting lets you play it as fast as you like. Errata are now easy to spot. Players need the same version to play each other online, so update to 0.2.9 before your next game.
+
+### 2026-12-20
+
+#### Cards and the board come alive
+- Your hand fans out in a gentle arc, cards lift as you point at them and the rest part to make room, and drawn cards fly from your deck into place.
+- Played cards fly to where they go, with a soft ring as they land in your card pool, stage or discard pile. Your rival's plays arrive the same way.
+- A card you point at catches the light with a subtle foil shine. A new Card foil setting turns it down or off.
+- Health rolls to its new number, the heart punches when it changes and beats when you are low.
+- When the turn passes, light crosses the arena to the player whose turn it is, and the arena has faint drifting motes.
+- Your deck shows how thick it is with a few thin edges, and thins as it empties. Shuffles riffle.
+- Buttons squash when you press them.
+
+#### Combat with weight
+- Attacks wind up, dash in with a short trail and land with a brief hit-stop, bigger for bigger hits.
+- A fully blocked attack clangs off the blocker.
+- A knocked out character turns slightly, drains to grey and shrinks, as if its life has left it.
+
+#### Small moments you can now see
+- The attack's speed and damage punch when they change, and the heart cracks when maximum health drops.
+- You see when your rival looks at your hand or your deck, when a new arena takes over, and when a card gains an ability or is barred from being played.
+
+#### Play at your own pace
+- A new Animation speed setting: Normal, Fast or Fastest.
+- Click an empty spot on the board or press Space to hurry what is playing. Nothing is skipped, it just plays faster, and the click never plays a card by accident.
+- The versus and coin intro follow your Animation speed, and a click or Space hurries them too.
+- A card you click or drag onto your card pool a moment before your turn to act is played as soon as you can act, instead of being lost.
+- On your turn the Ready flash says "Your turn!".
+
+#### Errata you can't miss
+- A card played to an errata now wears a round amber E under its cost, instead of a small letter in the corner.
+- The card's large preview lists each errata and its full text under the card's notes.
+- When an ability can't be used because of its errata cost, such as City Rampage's "Spend 1 momentum", the message names the errata cost and the card's E pulses.
+
+#### Runs on more machines
+- Every new effect has a lighter version at Low graphics, and a full board stays as fast to draw as in 0.2.8.
+- Everything new stays readable and on screen on small windows, down to a 1366x768 laptop.
+
 ## 0.2.8
 
 Fixes for 0.2.7: card counts, "you may" choices, block limits, backups and the game log. Players need the same version to play each other online, so update to 0.2.8 before your next game.

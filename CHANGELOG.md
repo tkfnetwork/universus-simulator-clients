@@ -4,6 +4,18 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.10
+
+A cleaner Play lobby and in-game menu. Players need the same version to play each other online, so update to 0.2.10 before your next game.
+
+### 2026-12-20
+
+- The Play screen is tidied up: your active deck, then the format, then Play now and Host, top to bottom. The format sits above both because it decides the game you find and the game you host.
+- If your active deck cannot be played in the format you picked, the reason now shows right under the format.
+- Join by code sits at the bottom of the open games list, and the list says so when no games are open.
+- The menu you slide out during a game uses the same buttons as the main menus, with smaller, centred icons.
+- Fixed an issue where your rival's name could carry hidden or control characters into your game; names are now cleaned before they are shown.
+
 ## 0.2.9
 
 The game comes alive: cards fly, land and hit with weight, the board breathes, and a new Animation speed setting lets you play it as fast as you like. Errata are now easy to spot. Players need the same version to play each other online, so update to 0.2.9 before your next game.

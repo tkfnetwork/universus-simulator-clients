@@ -4,6 +4,21 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.11
+
+Clearer feedback when you act quickly or try a card whose errata cost you cannot pay, and four rules corrections. Players need the same version to play each other online, so update to 0.2.11 before your next game.
+
+### 2026-12-21
+
+- A card you click or drag just before your turn to act comes round now glows faintly while it waits, so you can see it was kept and will be played.
+- When a card cannot be played because of its errata cost, its large preview now opens on the errata for a moment so you can read why. It closes on its own, or as soon as you click or point at another card.
+- Fixed an issue where Shin Godzilla Arrives' "Add this card to your momentum" always put the card at the end of your momentum; like any card added to your momentum, you now choose where it goes.
+- Fixed an issue where Tension's Roman Cancel token always went to the end of your momentum; you now choose where it goes, as for any card added to your momentum.
+- Fixed an issue where an attack that became unblockable in answer to the card blocking it still ended up blocked. It now stays unblocked, as the rules say.
+- You can now make a check in response while another check is waiting for responses; before, it was refused.
+- Your starting character can no longer be moved out of your stage by an ability or cost, as the rules say it cannot be removed.
+- For testing: start the game with --clean for a brand-new first launch that is deleted when you quit, or --profile=<name> to keep a separate sign-in, decks and settings under that name.
+
 ## 0.2.10
 
 A cleaner Play lobby and in-game menu. Players need the same version to play each other online, so update to 0.2.10 before your next game.

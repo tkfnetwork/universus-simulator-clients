@@ -4,6 +4,49 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.12
+
+### 2026-12-22
+
+- Fixed an issue where the game stopped when a player sacrificed all their foundations to cancel an ability, such as Rumbling's Blitz, while any of them was face down. The player now names their face down foundations as they go to the discard pile, and the ability is canceled.
+- Fixed an issue where Secret Past turned face up in your card pool after flipping itself while it was being played, with no card shown, which could stop the game. A card flipped while it is being played now stays face down in your card pool, or goes to your discard pile face up if its check fails.
+- Fixed an issue where Lady Nagant's "After it resolves, clear it or draw 1 card" triggered again after another attack resolved the same turn, such as a Russian Sickle played from your hand. It now triggers only after the attack her Form played, at most once per turn as it says, and the same holds for every ability that follows another one, such as "After this attack resolves" on an Enhance.
+- Fixed an issue where the game log said a price your rival paid to cancel your ability as your own effect, such as "Your rival's Unbreakable Cheer is destroyed by your effect" after Button Collector. It now says "Your rival destroys Unbreakable Cheer to cancel your Button Collector enhance", for every price a card lets your rival pay: destroying, sacrificing, discarding, removing, spending momentum, committing, flipping, sealing, losing health, removing counters and revealing.
+- Fixed an issue where the game log said a card your rival's effect moved as your own move, such as "You add Aerial Reinforcement from your discard pile to your card pool" after your rival's Garett Brett. It now names who moved it, such as "Your rival adds Aerial Reinforcement from your discard pile to your card pool", or says "by your rival's effect" when you chose the card. Cards added to a hand or card pool, put into a deck, removed from the game or sacrificed are all said this way.
+- The game log now says when an ability has no card to choose, such as "Cull the Weak finds no card to choose" when there is no backup in play, where it said only that the ability was played.
+- The game log now says when a random discard finds an empty hand, such as "Your rival has no card in hand to discard" for Blow to the Head, where it said only the draw.
+- The game log now says when a change to an attack's damage has no effect because its damage cannot be modified, such as a +2 damage bonus played after Nullifying Force, which now reads "+2 damage has no effect" on that attack.
+- Fixed an issue where a foundation or asset cleared from the card pool by an effect was built to the stage, such as "Your rival builds Reconsider" during the Combat Phase. Clearing a card puts it in your discard pile; only the End Phase builds the foundations and assets in your card pool. An attack cleared by an effect also goes straight to your discard pile instead of asking about your momentum, which the End Phase still does. Cards that say what happens when they are cleared, such as Clearing the Way, still do it.
+- The game log now says a card leaving a card pool for the discard pile is cleared, such as "Your rival clears Reconsider from their card pool", instead of "discards".
+- Fixed an issue where the game log said a flip by your rival's effect as theirs, such as "Your rival turns What do you fight for face down" after their Face Your Rival made you flip it. It now says the player who flips the card, such as "You turn What do you fight for face down by your rival's effect".
+- Fixed an issue where the game log said a card destroyed by an effect was discarded, such as "Your rival discards Porco's Noble Goodbye" after Mikasa's Fatal Cleave destroyed it. It now says "Your rival's Porco's Noble Goodbye is destroyed by your effect", and a card discarded from a hand is still a discard.
+- The game log now says when a backup loses stamina to pay a cost or by an effect, such as "Your Combat Submarine loses 2 stamina to pay a cost (1 stamina left)" for Consuming Their Own.
+- Fixed an issue where the game log said each milled card and each check card was discarded, such as each of the 3 cards Eren Yeager, Humanity's Hope milled being said as "You discard" before "You mill 3 cards". A mill now says only its mill line and a check only its check line.
+- The game log now says the change a player chose for an attack, such as "Your rival chooses -3 speed for Hunters' Pursuit" after Jin's Response, so a block's need no longer looks unexplained.
+- Fixed an issue where Gargantuan Grapple played as a block raised a keyword rating on your rival's attack, such as Running Out of Time's Breaker. "This attack" on an attack card means that card, so it now raises one of its own ratings, such as its Breaker for the block.
+- Fixed an issue where Cammy, Killer Bee could clear the attack in progress to pay "Clear 1 card other than this attack", dropping that attack. Bridget's "Flip 1 other card in your card pool" had the same issue. Both now need another card in your card pool.
+- Fixed an issue where Unyielding Strength and Makarov Dreyar, Guild Master gave their damage bonus to any attack. It now goes only to an attack printed with speed 3 or less, whatever its speed is now, and Makarov's -1 damage for each Throw attack still applies to every attack.
+- Fixed an issue where the game log said a Flip cost after the costs printed after it, such as Cold-Blooded Oppressor turning face down only after its 10 removed cards. Flips, readies and cards added to your hand or card pool to pay a cost are now said in the order the card prints them.
+- The game log now names an ability that triggers by itself, such as "Your rival's Sword Advantage triggers" before the +1 damage it gives, so a change to an attack no longer appears with no cause.
+- Fixed an issue where the game log said a card "does nothing" when one step had no card to choose but a later step still worked, such as Thumbs Up gaining you 2 health when your rival has no momentum to spend. It now says the card finds no card to choose.
+- Fixed an issue where an X defined as a number minus something could go below 0, such as Devil's Domination needing a negative check with many cards in your removed pile. X is now 0 instead, as the rules say.
+- Fixed an issue where cards glowed as blockers against an attack such as Luna Arc that makes you reveal a low block from your hand, when no other low block in your hand could pay it. Dropping one opened a cost picker with nothing to pick.
+- Fixed an issue where a card whose Response moves it could answer the same moment again from where it went, such as Might of the Cosmos after it went to momentum, Lethal Slash after it was removed and Numbers Advantage after it was built.
+- The game log's damage breakdown now includes damage the defender reduced, such as Toughest Punk in Junior High's 3, after any halving for a partial block.
+- Fixed an issue where the game log said a card played with no check, such as Demonic Catastrophe from your discard pile, passed a check "0 vs 6". It now says no check was needed.
+- Fixed an issue where the game log listed an ability's costs out of order, such as Evolved Ninjutsu saying it was sacrificed before it was committed. Cost lines now follow the order the card prints them in.
+- The game log now says when an attack's speed or damage is set as it is played, such as "Flying Heel Kick's speed and damage become 4" after Setting the Standard, rather than only the printed numbers.
+- Settings now has an About button beside Back. It shows the version you are running, the copyright notice and a disclaimer: UniVersus belongs to Boss Stage, Inc., and this is an unofficial fan-made client.
+- The Rules button in the game log now opens the rules page on Boss Stage's site. The old address no longer worked.
+
+### 2026-12-21
+
+- The game log now says when cards are readied: at the start of a turn and when an effect readies a card.
+- The game log now lists bonuses and penalties to an attack's damage separately, so a bonus that a penalty cancelled no longer looks missing.
+- Fixed an issue where the game log did not say when a card was added from a hand to the card pool face down to pay a cost. Your rival's log says "a card", so the card stays hidden.
+- Fixed an issue where the game log showed the old difficulty for a block that changes the attack's speed as you try it, such as Size Reduction. The log now says the attack's new speed and what the block needs after the change.
+- Fixed an issue where the game log said nothing when an effect had no card to choose and asked a question straight after, such as Electric Shock's "build 1 momentum card face down" with an empty momentum.
+
 ## 0.2.11
 
 Clearer feedback when you act quickly or try a card whose errata cost you cannot pay, and four rules corrections. Players need the same version to play each other online, so update to 0.2.11 before your next game.

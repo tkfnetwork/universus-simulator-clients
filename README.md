@@ -24,30 +24,30 @@ You bring the deck: build it on tcgs.io and it is ready to fight here. Card art 
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 70 MB | 2026-12-21T17:40Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 71 MB | 2026-12-21T17:42Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 75 MB | 2026-12-21T17:42Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 81 MB | 2026-12-21T17:41Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 70 MB | 2026-12-22T22:53Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 71 MB | 2026-12-22T22:54Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 75 MB | 2026-12-22T22:54Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 81 MB | 2026-12-22T22:54Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Want to be sure you got the right file? Check your download against what was built:
 
 ```
-12e8aa2718e15447a27e44babbe3575b56153f3761c838d00e4eecbce9205d17  linux.zip
-98624aecaaecc6c7c1369c8780119e75c1304dd99aa16a60679e8cd62342ed47  macos-arm64.zip
-ac15b080f35cfb7d478935d8727b153683429d9eb2eb251e622d141c1bee701c  macos-x86_64.zip
-5251d951a628da3dc138117ec3cb2e4af33514186f71d48653cdc1cc5c1ada37  windows.zip
+0a238b83211e173632d1fda9399069f36da51a827c147421bffc35ad47f9a2f3  linux.zip
+28418f9fc7b9747a049728931420d6eb973f4d4f3abddb7baca3a3ece04fd25d  macos-arm64.zip
+e363ed361ed4747dc773b151ebb2c9c1bf08c07764a4ecb0637613292321f809  macos-x86_64.zip
+1ad2b9c87bca6383b1f40ff2e21c7994d231bbbeed967788acb4c92ffaa4b5a4  windows.zip
 ```
 
 ## What is in each build
 
 | Platform | Version | Engine | Access | Channel | Relay | API | Built-in deck |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| linux | 0.2.11 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| macos-arm64 | 0.2.11 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| macos-x86_64 | 0.2.11 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
-| windows | 0.2.11 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| linux | 0.2.12 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| macos-arm64 | 0.2.12 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| macos-x86_64 | 0.2.12 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
+| windows | 0.2.12 | 4.7.2.stable.mono.arch_linux.ed1daf0bf | restricted | ALPHA | hosted | default | false |
 
 Curious what is new? What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
 
@@ -166,6 +166,8 @@ is fetched as you go, so the first run wants an internet connection.
 
 ## Copyright
 
-These builds ship no UniVersus artwork: card images are fetched from tcgs.io as they are shown.
+UniVersus and all related material are © Boss Stage, Inc. No ownership is claimed here.
 
-UniVersus, and any and all material belonging to it, is copyright UVS Games. No ownership of it is claimed here. This is an unofficial client, and is not affiliated with, endorsed by or sponsored by UVS Games.
+Universus Simulator is an unofficial fan-made client. It is not affiliated with, endorsed by or sponsored by Boss Stage, Inc.
+
+Card images are fetched from tcgs.io. No UniVersus artwork ships with the game.

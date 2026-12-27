@@ -4,6 +4,16 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.14
+
+### 2026-12-27
+
+- New setting: play cards by Drag, Click or Both. With Click, one click raises a card and a second click plays it, and dragging is off. Click another card to raise that one instead, or click elsewhere, right click or press Esc to put it back. The arrows over a card move it along your hand or stage. Drag is still the default.
+- Clicking the board or pressing Space no longer speeds up the animations. Set their speed with Animation speed in Settings.
+- The "Waiting for your rival" message no longer covers the middle of the board. The window wheel on the left shows when the game is waiting for your rival.
+- Buttons no longer show light specks at their corners.
+- Fixed an issue where Seal of Deprivation's second ability could not be used during your attack.
+
 ## 0.2.13
 
 ### 2026-12-27

@@ -4,6 +4,78 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.13
+
+### 2026-12-27
+
+- Fixed an issue where a card you dropped to block bounced back to your hand before it went to your card pool. It now stays where you drop it, as do cards you drop on your discard pile to pay a cost.
+- The large card preview floats gently again, and its notes move with it.
+- When an attack is blocked, the game now tells you what the block did and how much damage is still coming. A blocked Throw no longer just says "Blocked!".
+- Fixed an issue where One For All Full Cowling 45% Impact Detroit Smash could treat your last attack as blocked when it was not, after you blocked the Reversal your rival played to it.
+- Fixed an issue where a deck could start with a character whose own text says it cannot be your starting character. That deck is now refused.
+- Fixed an issue where the game could stop and wait for no reason after an effect told you to play a card that could not be played.
+- Fixed an issue where you could not play a Reversal or a Retaliate that had an extra cost when you had more than one way to pay it. The game now asks which cards to use.
+- Fixed an issue where two printings of the same card did not always count as copies of each other when their names use different capital letters, such as "Light It Up" and "Light it Up".
+- Fixed an issue where a rule for your next form, such as the one from Teleportation Stone, also stopped or was used up by a Reversal, a Retaliate or an attack an effect tells you to play immediately. None of those is a form, so failing the check for one no longer ends your Combat Phase either.
+- Fixed an issue where a rule for your next attack, such as the one from Distracting Gas, stayed after you played a Reversal or a Retaliate, or after a Multiple copy attacked. Each of those is your next attack.
+- Cards that help King of Fighters XIII cards now count the 30 promos that print its logo, such as Over 65,000! and Orochi Power.
+- Matches now run more smoothly. The game does far less work between moves and works out what you can play in less than half the time.
+- The game loads its cards in about half the time.
+
+### 2026-12-26
+
+- A message from the server, such as a restart coming up, now shows at the top of the screen on the menus and during a game. You can close it.
+- You can now report an issue from the menu or during a game (F1). You need to be signed in to your tcgs.io account to send one. The form shows exactly what gets sent and gives you a reference to quote. It appears once the server takes reports.
+- The Any format now takes older cards: 7,995 cards from outside Standard can be played in it, from sets as far back as Penny Arcade and Street Fighter. Only the Boss cards and one promo are still refused.
+- Two-way cards work in the Any format. Drop one on your card pool and choose which half to play. If only one half can be played, it is played at once. The half in play is shown the right way up on both screens.
+- A card with X as its difficulty now costs what X is. Point at the card to see what X is right now. If the card leaves X up to you, you are asked for the number as you play it.
+- When you point at a card, a line beside it now tells you if one of its abilities can never be played this game because of the characters, such as "Enhance not available: needs Astaroth".
+- Fixed an issue where a deck could hold a second copy of a character that can only be your starting character. The deck is now refused, as it already was for two different ones.
+- Fixed Press Conference stopping the game with an error after you used it to make your next attack easier.
+- Fixed an issue where a damage or speed bonus an attack cannot get still set off abilities that answer a bonus, and could use up an effect that doubles one.
+- Rules that last on a player, such as "cannot draw cards" or "attacks cannot get damage bonuses", now show as a chip by that player's buttons.
+
+### 2026-12-25
+
+- Fixed an issue where Falco Grice, Armin Arlert, Brilliant Mind, Spire of Conflux and Jet Jaguar, Warrior of Justice repeated an effect printed for "the second time" or "the third time" you play the ability on every play after it. It now happens on that play only.
+- A card that an effect counts as reviewed now sets off abilities that react to you reviewing a card.
+- Fixed an issue where abilities about one kind of attack, such as "after your Fury attack deals damage", ignored an attack that had been given that keyword. A gained keyword now counts.
+- Fixed an issue where Jaw Titan, Crushing Biter and Hiei, Dragon Within could use "after your rival plays a block" on your own block. They now answer only your rival's.
+- Decks still work after a card's second listing is dropped from the card data. A deck or pasted list that names the old number gets the card that stayed, and copies under both numbers count together.
+
+### 2026-12-24
+
+- Foil cards now shine in rainbow when you point at them, with the new foil look from tcgs.io. Other cards catch a soft white light. A card printed both ways follows the version you picked in your deck.
+- Corrected the text and printed values of 142 cards, mostly from older sets, such as abilities that were cut in two or missing a cost.
+- Reversal attacks work. After you block an attack, you can play an attack with Reversal from your hand to strike back.
+- Multiple works. Pay up to its rating in momentum during your attack, and that many cards from the top of your deck become copies of the attack that strike after it.
+- Gauge works. If the attack deals its rating or more in damage, you can build a copy of your starting character from your deck or discard pile.
+- Fixed an issue where Toya and Fateful Decision worked when your rival blocked your attack. Their "If you block this attack" now needs you to be the one blocking.
+- Fixed an issue where Lizard Tail Splitter could always be played again with Echo. Its Echo now needs your rival to have more than 10 foundations, as printed.
+- Fixed an issue where an ability that takes 1 or more momentum, such as Powerful, took only 1 when another card could help pay for it. You can now keep paying until you choose to stop.
+- Fixed an issue where Manly Rage's Blitz gave Powerful: 2 to the current attack. Your next Fury attack now gains it.
+- Fixed an issue where the Response on Woman could be used during your own attack to draw a card. It now works only on your rival's attack, as printed.
+- Fixed an issue where Countermeasure, Heroic Conviction and Hard Rock Witch did not react to Powerful or Frenzy, which also increase an attack's damage.
+- Fixed an issue where cards that add 1 foundation from your stage to your hand also let you take an asset. Only foundations can be picked now.
+- Fixed an issue where your rival's game still knew a card you revealed from the top of your deck after you drew it, such as with Kindhearted. It is hidden again once it is in your hand.
+- Fixed an issue where the game could crash if you closed it right after opening it.
+
+### 2026-12-23
+
+- Added Spotlight formats, each built around one world: Attack on Titan, Critical Role, Fairy Tail, Godzilla, Guilty Gear, Star Trek: Lower Decks, Teenage Mutant Ninja Turtles, Trigun and Yu Yu Hakusho. Choose one under Format on the Play screen to host or find a game in it. A deck needs 60 cards from that world, plus a character.
+- Fixed an issue where joining an open game in a format your version does not know checked your deck as if the game were played in Any. The game is now refused, and the message names its format.
+- Fixed an issue where Ogre Boulder had Stun: 1 only with a Team Rokuyukai character. Its first Stun: 1 now works with any character.
+- Updated the card data. About 470 more printings of cards you can already play now work, mostly promos and alternate art, and Spirit Gun from Yu Yu Hakusho is now playable.
+- Every copy of a card now plays by its latest printing. The 2018 Jaw Jammer now has the block its 2024 printing has, and Sung Jinwoo can start with either Skill Tree on every printing.
+- Fixed an issue where Toru Hagakure did not return your rival's attack to their hand.
+- Fixed an issue where eight cards let you play an ability that needs a symbol on your character without that symbol, such as the Air Enhance on The Lethality of Levi Ackerman.
+- Fixed an issue where five cards read the wrong zone or symbol. Mighty Blitz, Ibara Shiozaki, Piercing Thorn Lances and Genkai's Spirit Gun now read low instead of middle, and The Power of Love seals a Death foundation instead of an Order one.
+- Fixed an issue where Big Fist Fury let you reveal any attack for its Enhance. It now asks for a middle attack.
+- Fixed an issue where Healing Spell offered its stamina choice when you had no backup, then refused it. It now goes straight to choosing the player.
+- Fixed an issue where Mei Hatsume's Enhance lost its 1 health as an effect. It is now paid as a cost.
+- Added four Yu Yu Hakusho cards that could not be played before: The Toguro Brothers, Spirit Shotgun, True Identity and Yusuke.
+- Fixed an issue where Keiko's Support made a block 4 easier instead of 2, because it lowered both the difficulty and the block modifier. A block now gets only the block modifier change.
+
 ## 0.2.12
 
 ### 2026-12-22

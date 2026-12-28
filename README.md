@@ -8,9 +8,9 @@ Universus Simulator is an unofficial client for playing UniVersus online, one on
 
 1. **Grab your zip** from the downloads table below.
 2. **Unzip it anywhere and launch.** Your system will try to stop the first run of an unsigned download (they all do, and none of them say why), so follow the first-run note for your platform further down.
-3. **Sign in** with your [tcgs.io account](https://tcgs.io?game=universus&from=client), pick a deck and hit **Play now**. You and your rival need the same version to fight.
+3. **Pick a deck** and hit **Play now**. If the home screen asks you to sign in first, use your [tcgs.io account](https://tcgs.io?game=universus&from=client). You and your rival need the same version to fight.
 
-You bring the deck: build it on tcgs.io and it is ready to fight here. Card art streams in as you play, so the first run wants an internet connection.
+You bring the deck: build it on tcgs.io or import one you already have. Card art streams in as you play, so the first run wants an internet connection.
 
 ## What you get
 
@@ -24,34 +24,34 @@ You bring the deck: build it on tcgs.io and it is ready to fight here. Card art 
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 77 MB | 2026-12-28T00:36Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 74 MB | 2026-12-28T00:37Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 79 MB | 2026-12-28T00:37Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 84 MB | 2026-12-28T00:36Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 72 MB | 2026-12-28T09:18Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 70 MB | 2026-12-28T09:19Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 75 MB | 2026-12-28T09:19Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-12-28T09:18Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Want to be sure you got the right file? Check your download against what was built:
 
 ```
-fe6449fb441f716d5d589e0ead6e9b3da5bf4d96242461e5a22a7737db74b16b  linux.zip
-a055f5b5da6be5a7d26c07f0aab1c4f9178a7439b97647c3065428e9cd5117db  macos-arm64.zip
-2a42577d8d2c98c4edd28f6030884ce87c94757f9d2a92eeab8760e4c98dc11b  macos-x86_64.zip
-67ceb6a8f79d9ffddc9b5521ce4e743b3318ae6453b16050ecd11cffa795413f  windows.zip
+fa5ef2996653e270c46f67de46fd44689e789b71d8755d6e445db71b0ad40c82  linux.zip
+eed916a9078a37a3fc789bbab62962bfc22aaaacc7e63c61859b922e0635dd39  macos-arm64.zip
+c1fdb7ccad958415096ce9263b04c2c230e988c2a50725cc9ac0e22276cc23de  macos-x86_64.zip
+0e611f6c9f4f37ee55d0610f4eac8ecbe06dba394fe744c45cd77c4a1d12fc05  windows.zip
 ```
 
 ## What is in each build
 
-| Platform | Version | Engine | Access | Channel | Relay | API | Built-in deck |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| linux | 0.2.15 | 4.8.stable.mono.arch_linux.6b1d9928d | restricted | ALPHA | hosted | default | false |
-| macos-arm64 | 0.2.15 | 4.8.stable.mono.arch_linux.6b1d9928d | restricted | ALPHA | hosted | default | false |
-| macos-x86_64 | 0.2.15 | 4.8.stable.mono.arch_linux.6b1d9928d | restricted | ALPHA | hosted | default | false |
-| windows | 0.2.15 | 4.8.stable.mono.arch_linux.6b1d9928d | restricted | ALPHA | hosted | default | false |
+| Platform | Version | Engine | Channel | Relay | API | Built-in deck |
+| --- | --- | --- | --- | --- | --- | --- |
+| linux | 0.2.16 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| macos-arm64 | 0.2.16 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| macos-x86_64 | 0.2.16 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| windows | 0.2.16 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
 
 Curious what is new? What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
 
-An `open` build lets anyone play, signed in or not. A `restricted` build is gated by login: it wants a tcgs.io account that has been granted access to this client, and signs everyone else out. A relay of `local only` means the client looks for one on the player's own machine, so that build can only pair with somebody sitting at it; `hosted` means it reaches one over the network and needs no setup.
+A relay of `local only` means the client looks for one on the player's own machine, so that build can only pair with somebody sitting at it; `hosted` means it reaches one over the network and needs no setup.
 
 ## First run on linux
 
@@ -75,8 +75,9 @@ the one file.
 What you need to play
 ---------------------
 
-An account at https://tcgs.io?game=universus&from=client, and a deck of your own. Card art
-is fetched as you go, so the first run wants an internet connection.
+A deck of your own. If the game asks you to sign in, use your account from
+https://tcgs.io?game=universus&from=client. Card art is fetched as you
+go, so the first run wants an internet connection.
 ```
 
 ## First run on macos
@@ -134,8 +135,9 @@ going through a browser or a mail client. Nothing else to do.
 What you need to play
 ---------------------
 
-An account at https://tcgs.io?game=universus&from=client, and a deck of your own. Card art
-is fetched as you go, so the first run wants an internet connection.
+A deck of your own. If the game asks you to sign in, use your account from
+https://tcgs.io?game=universus&from=client. Card art is fetched as you
+go, so the first run wants an internet connection.
 ```
 
 ## First run on windows
@@ -160,8 +162,9 @@ the one file.
 What you need to play
 ---------------------
 
-An account at https://tcgs.io?game=universus&from=client, and a deck of your own. Card art
-is fetched as you go, so the first run wants an internet connection.
+A deck of your own. If the game asks you to sign in, use your account from
+https://tcgs.io?game=universus&from=client. Card art is fetched as you
+go, so the first run wants an internet connection.
 ```
 
 ## Copyright

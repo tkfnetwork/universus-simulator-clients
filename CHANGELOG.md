@@ -4,6 +4,12 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.16
+
+### 2026-12-28
+
+- Your deck's card art now loads in the background during the versus screen, so your cards are ready when you draw them. On a slow connection the game starts as usual and the rest keeps loading.
+
 ## 0.2.15
 
 ### 2026-12-28

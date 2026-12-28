@@ -4,6 +4,21 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.17
+
+### 2026-12-28
+
+- The Play screen is now part of the main menu, with three big buttons: Play now, Join a game and Host a game. Your active deck sits beside them and the format is along the bottom.
+- Host a game lets you pick Public, Unlisted or Private, and tells you who can join each one. Pressing one hosts straight away.
+- You can filter the open games by format.
+- Play now shows your game code while it looks for a rival, so you can send the code to a friend while you wait. Games started this way no longer show in the open games list.
+- Play now, the host buttons and Join on an open game are greyed out when your deck cannot be played in that format. The reason is shown under your deck.
+- Your name is on the main menu, with an Edit button to change it.
+- The Sign in button shows when you are being signed in or out, and the Decks button shows when your decks are loading.
+- Messages about setting up and joining games are clearer.
+- Joining with a code that does not exist tells you straight away. It used to keep trying for a minute and a half.
+- Error messages in the menus now show at the top of the screen, like other messages. Long messages wrap instead of stretching across the screen.
+
 ## 0.2.16
 
 ### 2026-12-28

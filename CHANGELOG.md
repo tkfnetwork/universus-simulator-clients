@@ -4,6 +4,12 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.15
+
+### 2026-12-28
+
+- Your rival's cards now move the way yours do, mirrored on their side of the board. A card they check goes straight to their discard pile, as yours does, instead of stopping over their deck first. Their committed cards turn the other way too.
+
 ## 0.2.14
 
 ### 2026-12-27

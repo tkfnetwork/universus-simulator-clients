@@ -4,6 +4,13 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.18
+
+### 2026-12-28
+
+- Starting the game no longer signs some accounts out.
+- The large card preview in the deck viewer is now the same size as the one in a game. It could be twice that size on a large screen.
+
 ## 0.2.17
 
 ### 2026-12-28

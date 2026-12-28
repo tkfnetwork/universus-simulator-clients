@@ -4,6 +4,12 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.19
+
+### 2026-12-28
+
+- The main menu no longer repeats your active deck's name under the buttons. Messages there, such as "Your rival left the game", now show at the top of the screen.
+
 ## 0.2.18
 
 ### 2026-12-28

@@ -4,6 +4,18 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.20
+
+### 2026-12-29
+
+- Fixed games stopping with "you and your rival no longer agree about the game". It could happen after the lower half of a two-way card had been played.
+- Cards with two costs that share one X, such as Millennium Games and Hobbies, no longer let you pick a number that the second cost cannot pay.
+- With Gill in play, the first attack you play in a turn keeps its +1 difficulty after you play it, so his Response asks for one foundation less. If its damage is no higher than its difficulty, you keep it and commit nothing.
+- Cards that say some cards do not add to progressive difficulty, without saying whose, now help both players. Before, only the player who used them got it.
+- Basara no longer makes you lose 2 health and stop gaining health when you chose to discard 1 momentum and did discard it.
+- Cards that read "your attack", such as Treasured Gift, no longer use your rival's attack when you play them while defending.
+- Cards that help you pay a momentum cost are now offered only when you have an ability that costs momentum in your hand, stage or card pool.
+
 ## 0.2.19
 
 ### 2026-12-28

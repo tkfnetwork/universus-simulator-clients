@@ -4,6 +4,34 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.24
+
+### 2026-12-29
+
+- Fixed a game that froze for both players when the last card of a deck was checked, printed an X, and the deck was cycled.
+- The battle log says "mid" when a card names the middle zone, where it showed an internal word.
+- When your deck runs out partway through a draw, cards that answer the draw answer it once, and cards that count the cards drawn count all of them.
+- The Sword Arts of the Ancient Shadow sets the check to 4 (or 6) minus the control of the card that was checked.
+- The Unbeatable costs X Dazed counters for a card with a difficulty of X, where it cost none.
+- Higher Calibur no longer makes a check when there is no committed card to choose.
+- The battle log names the right player when a card you took control of, like The Watch, is destroyed to pay a cost.
+- The battle log names …Surprise! Here's a Napkin... when its later damage bonus arrives.
+- The battle log reads properly when a player cycles and no cards are removed from the game.
+- Kurogiri (II) lets you play only the attack side of a two-way card it removed.
+- Kurogiri (II) no longer offers to block your own attack.
+- :: Fei Long ::, ·· Felicia ·· and other Responses that cost nothing no longer light up when they have nothing to act on.
+- The battle log says when an attack's damage or speed is doubled, as with Enigmatic Maneuvers.
+- The battle log says you discard a card attached to Bunches of Bananas to pay its cost, not that you destroy it.
+- "Your next attack gets +N or -M" and "+N speed or +M damage" are picked when that attack is played, as with Tiger Uppercut and Spirit Charged Punch.
+- Bonuses to checks to play cards, like Lady Kima of Vord, no longer change an ability's own check and are not used up by one.
+- "After you commit, ready or flip" goes by whose card it is, whoever's effect did it, as with Ochaco Uraraka (V) and Coup de Chevalier.
+- "That you could normally play" is followed: Alpha Male, Lion Stance and about 40 other cards no longer take cards that share no symbol with your character.
+- Dimension Door Ambush is not offered when there is no other attack in your hand to discard.
+- The Desperation on Mexican Typhoon is for T. Hawk alone, and the Stun on Hair-Raiser Slash for Mr. Brave alone.
+- The battle log words a chosen option for each player, as with Mirko: your rival's "your rival discards 1 card" reads "you discard 1 card" to you.
+- The battle log says when the chosen card has no ability to gain, as with Imitation, and when you try to block your own attack, as with Criminal Past.
+- The battle log names the chosen card and its X for Nagase's Blog, and the right player when Chester. adds the top card of a deck.
+
 ## 0.2.23
 
 ### 2026-12-29

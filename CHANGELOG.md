@@ -4,6 +4,37 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.22
+
+### 2026-12-29
+
+- Undercover now removes cards from the deck of the player who added the momentum, not always from your rival's.
+- Whereabouts Unknown, Kiga Cave and Twisted Moral Code can now be used once by each player in an Enhance Step.
+- Insanity Trap now only counts and stops cards drawn during the Combat Phase.
+- You now choose the foundation your rival gets back with ·Sheep Man· and Surrounded By Fools.
+- Golem Workshop can now also return an asset attached to your character.
+- Guardian's Mark now protects your other foundations and no longer saves itself.
+- Eyes On The Target now works on either player's Weapon attack and adds it to its owner's momentum.
+- Outworld Marketplace now takes away only printed keywords. Keywords the attack gained stay.
+- Soul Edge now discards the card it answers from the card pool, whatever type it is.
+- Cards that answer "adds cards to their hand", such as Walking Arsenal, now also answer abilities that return a chosen card to the hand.
+- The game log now tells both players what was named or chosen: numbers, keywords, card types, symbols, zones and options.
+- In the game log, checks now read right when no card is revealed, when there is nothing to beat, and when a foundation only counts as committed.
+- The game log now says who really discarded, cleared, milled, committed or readied a card, also when it was done to pay a cost.
+- Attaching a card, every change to an attack, and an attack that deals no damage now have their own lines in the game log.
+- Imperial Guard, Directing an Empire, Sword Breaker, Broken Promise and 15 other cards: everything before the colon is now paid up front, so canceling the ability no longer gives it back.
+- Protecting the Protector and Shitenketsu now also answer abilities that commit, flip, seal or remove your cards outside your stage.
+- Pacific Gifts: abilities on the two added cards no longer work that turn.
+- Paradox of Existence draws 2 cards only if the attack really went back to your rival's hand.
+- Uraraka, Huitzil and other cards that move an attack after it resolves no longer pull it back once it has left the card pool.
+- Blinding Speed no longer doubles the bonus to your rival's next check.
+- Baller: the revealed card blocks without a check only if its block zone matches the attack.
+- Power Stabilization Glove now counts a block you tried and failed.
+- Atoning for Ancient Sins changes the attack you are playing, not your next one.
+- Resurrection is offered only when the damage you would really take would defeat you, so half damage counts as half.
+- Just Retribution now builds every foundation and asset you blocked with.
+- Chun-Li: the form she lets you play on your rival's turn can now be a character card.
+
 ## 0.2.21
 
 ### 2026-12-29

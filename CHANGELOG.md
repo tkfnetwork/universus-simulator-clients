@@ -4,6 +4,89 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.23
+
+### 2026-12-29
+
+- Secret Past, Requiem for a Moth and other cards that say "Before you make a check" can no longer be used by the copy you are still playing.
+- 19 cards had a word the game took for a keyword, so part of them did nothing. They now do what they say, among them ·Yoshimitsu·, ·Bomb Man·, One Who Wanders, Stun Grenade, The Badger Club, Dragon Tail and Psycho Crusher.
+- With Team Consultant and Yoshimitsu, failing that check no longer ends the Combat Phase.
+- ·J. Talbain·, Red Lion Crest and other cards that help "your first attack" no longer help your rival's.
+- Chun-Li, Slide, Setsuka, Out for Revenge, Tabarzin and The Wielder of Miraculously Mystic Powers now change only the reversal they are about, not a later attack.
+- Photographic Memory, KAPLOW!!, Fighter's Fury, Tiao Wu Kick and From the Hawk, Alterness now keep the cards they reveal shown for the rest of the turn.
+- ·Reptile·, Reaching Out and Earthrealm Mercenary: the second sentence now works whatever the zone of your attack.
+- Mt Lady now gets a counter for every card you review, also when an effect has you review.
+- Experiments now answers only health lost to an attack, and The Psychic Powered Idol only being added to your stage by an effect.
+- Phantom Threat now counts its uses across turns until it changes zones.
+- Haymaker: a rival who plays no further form this turn now discards a card too.
+- ISSP Grapple does only one of its two halves, not both.
+- With Into the Iron Maiden or ··Saiki·· out, cards going to momentum or the discard pile are no longer committed first.
+- Plus Ultra! and Flame Aura lower the attack's speed to 0 before you check to block with them, not after.
+- ·Andy· [KoF], ··Proto Man··, DLN 000 and Treacherous Ballade count the cards discarded from a card pool.
+- After Queen Beam goes back to your hand, you cannot play it or a copy of it again that turn.
+- ·Gren· no longer offers to raise a check that is already over.
+- Directing an Empire and ·Omniel· are not offered when you cannot pay for them.
+- The game log shows the right number of counters when a card leaves with its last one, says when you are given a play and make none, and says only once that a card found nothing to choose.
+- Order Backslash gives the next Fire or Life attack half of that attack's own speed.
+- Gekiro goes to your momentum face up only if it dealt damage.
+- Monsoon Season's copies also deal half damage when completely blocked.
+- Slash Impact lets you choose how many cards to remove. Guts Slam discards the first foundation of your rival's next turn, not one played this turn.
+- Quest for Vengeance looks at the attack's speed as you play it. Psycho Crusher EXTRA lets your rival draw even if it deals no damage.
+- Soul Images gives Stun only to the attack played from your momentum. ·E. Honda· looks at your attack's difficulty, not the blocking card's.
+- A New Alliance draws only when your rival tries to block with a foundation. · Ninon · makes your rival discard momentum after you discard some.
+- Blue Flame Smolder counts only cards removed this Enhance Step. Freezing Execution holds foundations stunned by any of your attacks this turn.
+- Fusion Refusal does not make your next card harder when its own ability adds it to your card pool. Twin Fang Thrust draws only for its first copy.
+- The harder blocks of Maxi.. end with the attack. Team Art of Fighting needs three attacks with both Air and Order.
+- Man Beast and Reckless can no longer be paid for when the attack is too small. Memories from Ashes discards cards only for an All and Death attack.
+- Overwhelming Strength keeps your rival's character committed against effects and prices too. Autumn's Kiss counts only a zone you changed yourself.
+- Canyon Flyer, Kreutz Bloodline and Dropping In From Above no longer give their bonus to your first attack before your rival has had the chance to block it.
+- The Soul Eye and Pure of Heart stop the chosen card's abilities for the whole attack, not only its Enhance Step.
+- Gemini Beam only builds a character with your starting character's name.
+- From the Hawk, Alterness and Tiao Wu Kick keep the chosen card revealed all turn. James Hata can discard your rival's block.
+- The End Justifies the Means commits one of your own cards. The Golden Ticket helps the check of the attack you try next, even if it fails.
+- Trolling and Shearing Blades cut every bonus from the moment they take effect, also on attacks played afterwards.
+- Raise the Shield no longer makes your own attack unblockable.
+- You can commit foundations to pass the checks on Double Palm Shatter, Pharaoh Wave, Mysterious Stance, Seal of Structure and Flexible Body.
+- The block Presidential BBQ helps can use its Breaker. Looking For A Challenge also helps when you block with an attack.
+- Out of Mercy gives Stun only to a Charge or Fury attack (and ··Chun-li··, Deadly Up Close the same way).
+- Professional Model and Team Art of Fighting need cards with both symbols. Gun Head helps your next Throw attack whatever this attack is.
+- With Teleporting Hatches your rival draws, not you. Kula* copies the speed an attack really had.
+- Sweeping Tail Strike no longer stops the game when it picks a card it already revealed that turn. The same goes for other effects that take a revealed card from a hand.
+- Desperation with a number now works: while your health is below half your maximum, the card's difficulty is that number. About 130 cards have it, among them Sword Get Longer and Oar Strike.
+- The game no longer stops when a check paid for an ability empties your deck and a card can respond to the cycle.
+- A health gain can be canceled only once. A second copy of Seductive Beauty, :: Vega :: or SAMURAI SHODOWN no longer takes the same health away again.
+- Glamour now draws its card when your rival's non-Throw attack deals damage too.
+- Doppelgang copies the action half of a card that is an attack on its other half, and ··Ash·· lets you pick the half.
+- Dangerous Hybrid, Grappler, Inner Demons, Rapid Ares Style and 11 other cards now lower the difficulty itself instead of raising your check, so you see the right number before you play.
+- ·Tomahawk Man· and Silver Tomahawk now set the difficulty of a mid block to 7 or 5 instead of adding that much.
+- The game log says how long a silenced card stays silenced, and mentions ··Roy·· only when he keeps cards from readying.
+- A Response like ··· Morrigan ···'s no longer lights up when you can pay each part of its cost but not all of it together.
+- Luminescent Lash, A Dark End, Dan's Fireball and 8 more cards now show your rival's hand or momentum only to the player who looks.
+- Righteousness can change the current attack when it joins your card pool in the middle of it.
+- "Your rival's checks get -1" now counts for ability checks too, as with Tomura Shigaraki (III).
+- Chicanery can replace a card with difficulty 0, and only with a card you could play.
+- Abilities that compare your attack with the one before it, such as ·Victor·'s, can no longer be used when there was no attack before it.
+- The game log now says who really sent a card to momentum or built it, as with Red Tail Gunfire.
+- Mentally Unstable now gives you back as many cards as you put under your deck.
+- Undertow and Death Charge grow as soon as your rival tries to block, even if the block fails.
+- :: Cassandra :: can respond when your rival's block fails, and ·Sniper Joe·'s block bonus now helps the block itself.
+- Frightening Appearance, Merciless and Ruthless no longer trigger after your rival tried to block and failed.
+- With Expert Flurry, Karate Chop, Soul Fist and 18 more cards, you now choose which of your rival's momentum is discarded, without seeing it.
+- With Bad Stone, your rival now chooses whether to take the momentum.
+- ·· Sankuro ·· can no longer lower an attack's damage below 1. Tiger Knee takes 1 speed for each copy, not 1 in all. The Trigger gives its +1 damage to attacks with 4 or more damage too.
+- With ·· Lord Raptor ·· you may leave the revealed card on your deck.
+- Blasting Through, ·Bomb Man·, Improved Design, ·Nightmare· and other cards that say "face up attack" no longer work on Multiple copies, which are face down.
+- Inner Circle gains health once per turn. Mandalay asks for +2 or -2 damage when the attack in the named zone is played.
+- With Press Your Advantage, your rival picks one of the cards you could play, and it is played right away. Hanzo* and 5 other cards that tell you to play a card now do so at once too.
+- After KNEEL BEFORE ME!, ··Paul Bittner·· or Dead for One Thousand Years, copies of the card have no abilities wherever they are, also those that come later in the turn.
+- Stormhammer, Hellgate Executioner, ··Scorpion·· and 7 other cards that say "this Combat Phase" now mean only that.
+- Chobi Jishi and Lightning Sword now work while they wait in your card pool.
+- S Class Noble compares health as it was before the gain.
+- Final Cursed Entombment, Tombstone Stunner and 5 other cards cannot be discarded in the Combat Phase, but can still go to your momentum or hand.
+- No Chance now discards the attacks and actions it turns face up.
+- With Well-Travelled you can still block after a check that was too low.
+- Give Me Your Best Shot, Shokan Stomp and 3 other cards are now kept in the card pool in every phase, but you can still pay with them.
+
 ## 0.2.22
 
 ### 2026-12-29

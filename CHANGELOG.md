@@ -4,6 +4,23 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.26
+
+### 2026-12-29
+
+- Searching your deck for a card no longer refuses every card you pick. It could happen in the Any format, and with cards like Charismatic Approach the game could not go on.
+- A match that could not load its board at the start tries again instead of staying empty.
+- Titan Cliff draws a card for each card you discard with it.
+- Idun Box also makes your rival's unblockable attack blockable.
+- The battle log no longer says an attack "is no longer unblockable" when it never was.
+- The battle log tells you which ability Eraser Head (II) took from an attack, even when there was only one to choose.
+- The battle log names the ability picked with cards like Kiss Gunner's Daughter and Werelight when it was the only choice.
+- The battle log says when an effect made a check successful, as with Instinctual Rivalry.
+- Cards that look at the attack that hit you, or that you blocked, read a Multiple copy as the attack it copies.
+- Shadow Ripper asks for its card in your card pool first, then whether a foundation or asset goes to your staging area.
+- A block that gains Breaker as you play it, as with Valkyrja's Shield, can use it.
+- Effects like Wolfkrone Monument, Time Stopper and Soul Burner that ask you to choose can no longer be skipped by passing.
+
 ## 0.2.25
 
 ### 2026-12-29

@@ -4,6 +4,36 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.25
+
+### 2026-12-29
+
+- Opening the game no longer says "Game is not available at this time" while it is still connecting: it checks with the server during the splash, and shows a row of committing cards if that takes longer.
+- When the server cannot be reached, the menu says so, keeps trying by itself, and lets you continue offline to your decks and settings.
+- You stay signed in when the game starts without a connection.
+- ·Vincent Grey· and other cards that answer a check to play an attack no longer answer a check to block with one.
+- Tough and Cool reveals your momentum just before the Block Step, and you must block with that card if you can.
+- Mei-Lin's Ward, Dreaming of the Reward and Fights in the Shade also wait until just before the Block Step to reveal.
+- Tira's Contract plays the block it reveals when that card can block; it is no longer a choice.
+- The Ancient borrows abilities from your foundations only, not from your character or assets.
+- Sweet Nothings and J-Pop Star discard your rival's attack too, where the attack used to stay.
+- ·Mike Hardiman· keeps both committed foundations from readying, not just your rival's.
+- Blasting Through, Changing Directions, Web Of Blades and other cards that say "Before your attack's Block Step" can no longer be played during your rival's attack.
+- The battle log no longer says Chronostasis found no card when it chose one of your rival's.
+- The battle log says once, not twice, that an attack stopped by a card like Dodge! deals no damage.
+- The battle log says once that you looked at the top card of your rival's deck, as with Dream Thief and Plug-In.
+- Cards that change a card's difficulty, like Recipro Turbo and Instant Shining Flash, no longer make blocks easier or harder: only cards that speak of blocks or checks do.
+- Chinese Sword Style, Ivy, X.F.L.A.T. and similar cards are no longer offered for an attack that does not fit them.
+- Overflowing Power and Armored Muscles compare the damage dealt with the attack's printed damage.
+- When Kyoufu cancels a block, responses to the block wait until your rival has blocked again or declined.
+- Azwel and Hype Man count the attacks your rival discarded from the top of their deck.
+- An action or reversal that fails its check no longer counts as an ability played, so cards like The Devil Within are not offered for it.
+- Siegfried no longer asks your rival to flip a foundation when the check for his Enhance has already failed.
+- Sheeva's "Draw 1 card or your attack gets +4 damage" lets you choose one instead of giving both.
+- Killing Bite no longer says its Stun was cancelled when your rival discards 2 cards instead.
+- Charismatic Approach has both players take a card from their deck, as printed.
+- The battle log says when checks are made from the other player's deck, as with Quick to Anger, and names an action that turned itself face down to pay its own cost.
+
 ## 0.2.24
 
 ### 2026-12-29

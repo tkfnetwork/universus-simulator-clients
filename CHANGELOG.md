@@ -4,6 +4,22 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.21
+
+### 2026-12-29
+
+- Attacks such as Queen Beam that say what happens when they are blocked now do it by themselves, with nothing to play.
+- Cards such as Blade Expertise that give a keyword to the card you just played now give it to that card, not to the attack it blocks.
+- Abilities that go off by themselves no longer show up when there is nothing for them to do.
+- Done no Wrong now saves a card whose check was short by 1. Before, the card was discarded anyway.
+- An attack that can be played from your momentum, such as Inverted Knife Throw, can now be played while it is face down there.
+- Cards that ask for a Combo Enhance, such as Dragon Lifter, no longer count other Combo abilities.
+- The game log no longer shows raw code words when a card makes you or your rival pay extra to play something. It now reads, for example, "Your rival must discard an attack to play their next attack".
+- When a card makes your rival move their own cards, the game log now says your rival did it, not you.
+- The game log now says when cards go from a hand to a deck. The rival's cards stay hidden: you read how many, not which.
+- Many small fixes to what the game log says: copies of an attack are named, "your rival's" is used where it said "their", and an attack blocked by an effect no longer reads "blocks with" and then nothing.
+- The marks that say what a card is protected from, or what a player may not play, now name every case correctly.
+
 ## 0.2.20
 
 ### 2026-12-29

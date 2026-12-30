@@ -4,6 +4,19 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.31
+
+### 2026-12-30
+
+- New: Practice, on the main menu under Play now. Pick two decks and play without an opponent or a connection.
+- In Practice, "Play the AI" gives the other deck to the computer, which plays by simple sense: it builds, attacks, blocks and commits when it is worth it. It never looks at your hand.
+- In Practice, "Play both sides" lets you play both decks. The board turns round to whichever deck has to answer.
+- With Screen shake off, or reduced motion turned on in your system, the board fades softly from one side to the other instead of turning.
+- Join a game now has "Host a game" and "Play now" at the bottom right, so you can go straight on when no listed game suits you.
+- Transform and ·Voldo· no longer stop the game when there is no attack in the discard pile to choose.
+- Cunning Puzzler no longer stops the game when you play your next attack.
+- The two sides of a game no longer fall out of step when a card goes back to a hand while its effect is still waiting, such as Ryukyu Agency Trainees before you build your next foundation, or when an attack is taken back to a hand during its Damage Step.
+
 ## 0.2.30
 
 ### 2026-12-30

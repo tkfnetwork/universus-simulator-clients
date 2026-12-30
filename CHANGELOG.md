@@ -4,6 +4,56 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.28
+
+### 2026-12-30
+
+- New setting, "Offer every ability": the game also stops for abilities that would do nothing right now. It is off by default, so the game skips them for you.
+- In small windows, the hints in Settings now show when you point at a setting's name.
+- Abilities that answer a card being committed, such as ·The Dark One·'s, can now be used when the card is committed to pass a check.
+- Abilities that answer foundations committed to pass a check, such as Pyramid Explorer's, now also answer checks made by abilities, and no longer count a character committed on its own.
+- Older abilities that start with "If ...", such as those of Duplicate Deception Stab and Juni's Cannon Spike, can now be played when the "if" is not met, and that part then does nothing.
+- Ryu's Tatsumaki now compares its difficulty with the difficulty the blocked attack has now, not its printed one.
+- Shadow Monarch Skill Tree now only plays attacks that have both Shadow and Shift from your discard pile.
+- When your deck runs out in the middle of a mill, cards that answer it are offered once for the whole mill, not once before and once after the deck is cycled.
+- Intestinal Fortitude: "Ready 1 of your foundations" can only be paid when you have a committed foundation to ready.
+- What an ability asks for before its colon is now paid before your rival can answer. Coffee Samba's 2 cards, for example, are drawn even if the ability is canceled.
+- When an ability's cost has you name something, as with Time for Rest, you now name it before your rival can answer.
+- The battle log no longer says an attack's speed changed when only the block got easier, as with Wandering Master.
+- Responses such as the one on ·· Felicia ·· can now be played even when there is nothing for them to act on.
+- Cards that help one kind of attack, such as Titan's Power, can now be played during any attack. Other attacks get no bonus from them.
+- Show-Off and Eye Patch can now be played in the Draw Step.
+- Leave it to Chance and Crushing Truth can now be played even when they would change nothing.
+- The battle log now says when an ability, such as Titan's Power, does nothing.
+- Hidden Base used before your rival's Draw Step now makes them draw from the bottom of their deck. Before, they drew nothing.
+- Good Looks now takes cards from your momentum when it replaces your Draw Step.
+- The second player's extra card on their first turn now counts for cards like Hidden Base and Good Looks.
+- Two copies of Unorthodox Movements no longer both replace the same draw.
+- Thanatos and Moros now adds an action from the hand you reveal to your momentum.
+- Blue Flame Palm Strike now discards the other revealed cards.
+- Teleporting Hatches no longer discards your own Ally attack when your rival has no hand.
+- With Unorthodox Training, a rival with no hand no longer picks a card from yours.
+- Flying Scissor Kick and Ridiculously Flexible now turn a partial block into a complete one.
+- A block that is cancelled no longer counts as a blocked attack this turn.
+- Body Press now asks only a Zangief player to choose. For everyone else, the rival draws 5 cards and discards 6.
+- MM:\Copy played as a block now gives Stun, Powerful or Breaker to itself, not to your rival's attack.
+- Switching a deck with a discard pile no longer counts as milling, and neither does a card searched for and put into the discard pile.
+- Firefly Gunner now adds another card from your card pool to your momentum, never itself.
+- ·D'Janette· and other cards that answer a card played as a form no longer answer Enhance or Response actions, or cards an effect lets you play at once.
+- After Pulled My Trigger, actions can still be played for their Enhance abilities.
+- The battle log now says when an attack like Kiko-Sho deals half its damage through a complete block.
+- Ryo, Robert, Izuku Midoriya (IV), Consumer of Planets and others: the part that says "this attack" now works on any attack, not only the type named before it.
+- Going Undercover no longer stops your rival's attack from getting bonuses.
+- Ingenium no longer readies your foundations during your rival's attack.
+- When a card asks for two checks, a card that answers your commit now answers it once, not twice.
+- The battle log now counts the whole discard pile when a deck cycles.
+- Warm Wishes, Skull Chopper and ·Vice·: the extra cost for playing action cards is now also paid for the action half of a two-way card, and no longer for a half that is not an action.
+- Kuchu Tatsumaki Senpukyaku EXTRA: you no longer draw in your Draw Step after using it. Change Immortal, Looking for Peace and Hulking Brute now also stop a Draw Step that comes while they last.
+- The second player's extra card on their first turn is no longer offered twice when their deck runs out on it.
+- Doppelgang and ··Ash··: the battle log no longer says the copied card came from the player's hand.
+- Surprise Wave, Hazan Shu, Soaring Crackdown Cane, ·Barrett Bryant· and Toya Setsuno: the battle log now says a card was played face down as a copy, not that the copied card came from the momentum, stage or deck.
+- Hugo***: on the second player's first turn his search now also counts that turn's extra card, and a foundation found for it is not drawn a second time.
+
 ## 0.2.27
 
 ### 2026-12-30

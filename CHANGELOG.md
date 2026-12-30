@@ -4,6 +4,39 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.30
+
+### 2026-12-30
+
+- A card with several abilities now shows all of them each time you click it, even when only one is left. The ones you have already played are greyed out, so you can see which one you are about to play. A card with one ability still plays it straight away.
+- New setting: "Auto play last available ability". Turn it on to play the last one without being asked. It is off by default.
+- In small windows, the Settings list now scrolls, and the hint under each setting is always shown.
+- Emergency Rations and Dead for One Thousand Years now work against an ability whose cost flips its own card, such as Prehensile Tail.
+- When the Moon Comes Over the Mountain…, Equinox, Bounce Back, Polar Warp, Yoshimitsu, Atoning for Wicked Deeds and Ninja Outcast now recognize a card that flipped itself to pay for its ability.
+- The Dark Side of Karma no longer cancels an ability on a Weapon card that flipped itself.
+- Jupiter Jazz, Seafood Slugger and other cards no longer ask you to choose an option when their "If" is not met. The log says the condition is not met.
+- World Warriors, Rindokan and other "If your attack deals damage, choose 1" cards no longer ask for a choice during your rival's attack.
+- Yeetus Deletus and Driven by Retribution can move any card in your rival's stage except the starting character, not only foundations.
+- Call of the Reaper also readies your character if you committed it for the check.
+- An action played at once by Dragon Arc Kick, Rekka Ken or Pure Soul Loop no longer counts as your form.
+- Focused and Patient: a card discarded from under one you leave on your deck no longer counts as milled.
+- A New Low only answers a failed card your rival played from their hand.
+- Heart of Gold, Forceful Resolution and Unconventional Martial Arts no longer take your rival's momentum when you block their attack.
+- Confession no longer stops you from blocking with the card you named.
+- Run, Idiot!, Defender of the Empire, To the Ends of the Earth, The Demonic Guard and Immortality: the "If you block this attack" part now only happens when you are the one who blocks.
+- With "Offer every ability" off, you are no longer asked about abilities like Burnout's "Your attack gets +2 damage" during your rival's attack.
+- ··· Morrigan ··· can no longer use her Response while she is committed when the ability she copies is "Playable while committed". The same goes for the other cards that play an ability printed on another card.
+- ··· Morrigan ··· can now play a "First Form" or "First Enhance" ability with her Response if you have not played one of that type yet.
+- The battle log now says which card does not count toward progressive difficulty, for example with Onyankopon.
+- Dragon Arc Kick, Rekka Ken and Pure Soul Loop: an action they have you play is now played right away, before any other form or a pass. If it cannot be played, the game goes on.
+- The battle log no longer says an ability "does nothing" when part of it was done, as with Deadly Swarm, Evasive Maneuver and Terrifying Injury.
+- Full Power and cards like it no longer say they trigger again on a re-check that cannot be re-checked.
+- A speed or damage bonus given to your next attack now counts as that attack getting a bonus, so cards such as ·Anakaris· and Plow through Enemies answer it.
+- Senjutsushi, A Hero's Training and Tsuyu Asui now give the attack their bonus after the check.
+- Cards that give an attack a bonus after its check, such as ·Dr. Cossack·, Overflowing Power and ·Kyo·, now also work when the attack is played as a reversal.
+- Signs of Friendship now answers only enhance abilities that grant a damage bonus, and negates only that bonus.
+- Stone Mail no longer cancels an ability that sets an attack's damage to a number.
+
 ## 0.2.29
 
 ### 2026-12-30

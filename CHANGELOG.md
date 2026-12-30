@@ -4,6 +4,64 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.27
+
+### 2026-12-30
+
+- Demanding Sacrifices only takes away and counts keyword abilities: traits such as Fury or Charge stay on the attack.
+- Smell the Blood works with an attack that only has traits.
+- Shoryu Cannon remembers the card type your rival chose, so you draw the cards when 4 or more are of that type.
+- Head Ringer and Exist Within remember the card you named, and Swing Tomahawk adds as much momentum as your rival discarded.
+- Donovan no longer silences your rival's two cards twice when you have nothing to choose.
+- Nakoruru no longer makes you choose from your own momentum when your rival has none.
+- Pyramid Explorer can choose a face-down foundation.
+- The battle log says when an effect like R. Mika's halved an attack's damage.
+- America's #1 Hero no longer limits your own blocks when you use it during your rival's attack.
+- Cards that improve "your attack", such as Tradition of Battle, Surge and Kickboxing Discipline, no longer improve your rival's attack.
+- God of Muay Thai, Blink of an Eye and other cards that ask if you dealt damage to your rival no longer count damage dealt to a backup.
+- Iron Dragon's Lance puts your rival's attack into their momentum before they draw.
+- Forged to Defeat Evil can no longer be played when your rival lowers their own check.
+- Rush Dog, Ambe Yataro, Bear Rush, Machine Gun Dog, Inverted Knife Throw, Rouge Signet, Shield Big Bang, Risky Encounter, Demonic Catastrophe, The Attack Titan, Chronostasis, Fei Long., Shadow Strike and Inner Peace now play the card at once when their Form says to, instead of only allowing it later.
+- Primitive Instinct: you now block with the card you chose if you can.
+- When an effect plays an attack for you, you choose whether it attacks your rival or one of their backups.
+- The log now says when a card an effect should play cannot be played.
+- Kazuki*, Bryan Fury·, Acheron and Nirvana, Reckless, Up Her Sleeves, 7 Iron, Ready for Anything, Autumn's Kiss, ·Hwa· and ·· Felicia ·· can no longer use their "your attack" abilities on your rival's attack.
+- Ninja of Justice and Combat Gauntlets no longer change the zone of your rival's attack.
+- Guardian's Mark and similar cards are no longer offered when your rival's ability can only hit an asset, character or backup.
+- Sake Slash goes to your momentum face up with its tokens, so its Response can be used from there.
+- Losing the game to your own card now says so, instead of saying your rival won with it.
+- The log says which attack a Multiple copy is a copy of.
+- Cards that answer 1 foundation being committed, destroyed, flipped or built, such as Master of Weaponry, Getting A Tour and Saving Bakugo, now affect 1 card. If several went at once, you pick which.
+- Thundering Assault adds the difficulty of 1 committed foundation, not of all of them together.
+- Blinding Rage looks for copies of 1 destroyed foundation, which you pick.
+- Darkhunter of the Night and Ibuki. no longer count their own commit when they add speed for the committed card.
+- Super Soldier, Program Malfunction, Chinese Boxing and Beyond the Gate no longer affect themselves when your rival has no foundation to commit.
+- Tondo Reversi's +2 speed can only be played if you played an attack as a reversal this turn.
+- Dread Pirate and other cards that add "the checked card" now add the card from the check they answer, even after a re-check. They also work when the check was made to pay for an ability.
+- Sloshed only answers the re-check itself.
+- Flash of the Blades only rewards a Weapon attack that deals damage.
+- "Sacrifice" no longer gives Powerful to a Throw attack.
+- Kota's speed bonus only goes to a low or Water attack.
+- Heart of a Fighter only makes a reversal to a blocked attack easier.
+- Beginning Mission!, Unfinished Business and Master of Weaponry no longer change your rival's attack.
+- Charlie..: the Response to a Stun your rival cannot fully pay now comes when the Stun resolves, and costs them 1 health for each foundation they could not commit. A cancelled Stun costs nothing.
+- Mezentius Desert Threat: a cancelled Stun no longer makes your rival discard.
+- Overly Dramatic, Funky Tomato and other cards that answer a change to speed or damage now tell an increase from a decrease.
+- Seal of Retribution no longer answers a bonus to the next attack.
+- Armor-Clad Faith and ·Nehtali· can only take a keyword ability, not a trait such as Weapon.
+- Bitter Rivals can only discard a card with a keyword ability, not one with just a trait.
+- Cards that answer a card readying, such as Sake Slash, Persistence and Ring Veteran, can now be used when cards ready at the start of a turn.
+- Cards that answer a draw, such as Inner Mastery and Demon Hunting, can now be used after the draw at the start of a turn.
+- Cards that tell you to play another card, such as Raging Phoenix Soul, Ring Barrage and Channel Chaos, now have you play it right away instead of only allowing it later.
+- When a card tells you to play a card from a pile both players can see, such as Festival of the Damned, you now choose one that can be played, if there is one.
+- The Curse Broken no longer stops the game when an ability is canceled.
+- The Izuku Midoriya whose response builds a checked copy of one of your foundations no longer stops the game when a check is made.
+- A high block no longer stops any of a low attack, and the other way round, when a card such as King of the Sea or Dexterous Assault changes a zone after the block. The attack is simply not blocked.
+- Cards that answer an attack added to your momentum, such as Cocky, Failing Health and Tenbatsu, now work when you keep the attack at the end of your turn.
+- Tiao Wu Kick and Flames of Disaster now do what they say when you play them, not only when another card adds them to your card pool.
+- Scarlet Thunder now also answers a card your rival plays from somewhere other than their hand.
+- Beast Titan now draws when a Titan backup goes from your stage to your hand, deck or momentum.
+
 ## 0.2.26
 
 ### 2026-12-29

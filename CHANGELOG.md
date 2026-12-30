@@ -4,7 +4,7 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
-## 0.2.28
+## 0.2.29
 
 ### 2026-12-30
 

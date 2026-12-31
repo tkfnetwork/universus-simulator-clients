@@ -4,6 +4,19 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.35
+
+### 2026-12-31
+
+- High Slash, High Thrust, Rindokan, Shout! and other cards that offer a choice "if this attack is blocked" or "if it deals damage" now ask when that happens. Before, you or your rival had to choose too early, sometimes for nothing.
+- Time Stopper, Shoulder Throw, Branching Snare and Whip Crack: you now choose the bonus when the next attack is played.
+- An attack that gained Throw now counts as a Throw attack for "your non-Throw attack", and one that lost it does not. The same goes for other keywords.
+- Dashing Demon Cradle, Bat Spin and Negative Stolen now ask in the End Phase whether they stay in your card pool.
+- Camellias now discards its Multiple copies as they arrive.
+- With Li Long's Conditioning, cards that answer the card you checked now hear both cards. After a re-check, the card you checked is the new one.
+- ·Gill· now needs a face up attack. ·::: Chun-Li :::· no longer lowers the difficulty for cards that did not count anyway.
+- The battle log now says when your maximum health goes up and which card was put on top of a discard pile. It no longer says you choose every card of a hand you only show.
+
 ## 0.2.34
 
 ### 2026-12-31

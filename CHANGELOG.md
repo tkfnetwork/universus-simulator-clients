@@ -4,6 +4,59 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.33
+
+### 2026-12-31
+
+- Cards that print a block and may also be played as another one (Shinku Hadoken, Soul Spark, Overhead Crash and others against Ranged attacks) now ask which block to use, and say what each needs and whether it blocks completely or partially. When only one of them can block the attack, it is played without asking.
+- Pressure Astern can now block a low Throw with the block its ability gives it.
+- Primitive Instinct no longer removes a block that has already left your card pool.
+- A few more abilities no longer stop the game when their card has been shuffled into the deck by a cycle.
+- When several effects each let a card block, such as Gunslinger's Focus with Overhead Crash, you now choose between all of them.
+- Unorthodox Fighting Style: when you must discard momentum twice to block, any two cards can now pay. Before, the block could get stuck on some choices.
+- Nagase Spiral can now be played with Peaceful Coexistence in effect whenever you hold cards for both costs.
+- Violent Past and Polar Warp no longer stop the game when used from a face down card that became a copy of them.
+- An action played just as the turn ends, such as Evil Vs Good, now leaves the card pool before the next turn begins.
+- The wheel no longer shows your rival's question for a moment under the wrong step.
+- In Practice, the AI now discards spare foundations in its Review Step when it has plenty, so it finds its attacks again.
+
+## 0.2.32
+
+### 2026-12-31
+
+- :·: Vega :·: and ··· Hanzo ···: "add it to the bottom of your deck" now moves your attack once it deals damage. Before, nothing happened.
+- Flurry of Thrusts and Tiger Style now add the attack to your momentum instead of themselves. With Tiger Style you may say no.
+- Spinning Back Fist now asks before it leaves your card pool to gain you health.
+- King of the Sea now lets you keep your block's zone, and Bearer of the Makai Whistle lets you say no to the search.
+- Minoru Mineta (II): on your rival's turn, they may now build the top card of their own deck. Before, you built yours.
+- The battle log now says a rating "becomes 0" for Otaku Hater, Last Priestess of the Winds and Yi Shan's Spinning Backfist, and shows the real amount when damage is reduced to 0.
+- Strength of the Mountain, Phases of the Moon and similar cards are no longer said to trigger when there is no damage to reduce.
+
+### 2026-12-30
+
+- A price that takes more cards off your deck than it has left can now be paid: you take what is there, your deck cycles, and you take the rest.
+- If your health runs out while you pay such a price, it is dealt with once the whole price is paid.
+- Geyser Thrust now lets you pay with your rival's momentum after its Enhance. Before, the cards were offered and the payment was never accepted.
+- An attack that stays in your stage (Tatsumaki Senpukyaku, Hatobi Kudaki, Kazekiri, Cursed Mark, Press of Death, Psycho Cannon, Yoga Inferno) no longer offers the abilities meant for when you attack with it. Abilities that say they are played from the stage still work.
+- Evil Plans and One-sided Crush now return a check to its starting value even when another card set it to a number, such as The Sword Arts of the Ancient Shadow.
+- Mortal Strike now keeps each player from adding cards to momentum only during their own Combat Phase, not while they defend.
+- Felicia, Ball of Yarn, Rolling Buckler, Soul Fist, Perfect Memory, Eugenia and Imitation now let you choose only a card that has an ability of the kind they borrow.
+- The battle log now says when a card cannot be added to a momentum.
+- "The next card", "the next attack" or "the next check" this turn, with no player named, is now one bonus for whoever plays next instead of one for each player: Not My Problem, Now... It's Your Turn, Enemies Now Friends, Seal of Malice, Thousand Sheet Pierce and others. A block counts as the next card.
+- Shinobi Prodigy's -3 speed now applies to the next attack from either player.
+- Phantom Sway, Rapid-Fire Prism Beams, Binding Arm Bar and other cards that "commit and freeze" can now freeze a committed foundation when there are not enough ready ones. Frenzied Dive seals in the same way.
+- The battle log now says whose attack was missing when an ability does nothing.
+- With Screen shake off, or reduced motion turned on in your system, the white flash as "VS" lands before a game is gone. Reduced motion in your system now also stops the screen shaking.
+- With reduced motion, the coin toss now fades in and out softly instead of the board going dark and light at once.
+- Running out of cards and cycling your deck in the middle of an ability or a check no longer stops the game.
+- A card that is added to your momentum face up no longer stops the game when an ability adds it from your hand or deck.
+- Answering an attack that has already been taken away no longer stops the game.
+- A card played face down as a copy no longer stops the game when its text removes, clears or builds it.
+- An action played while the card pools are cleared at the end of the turn is now cleared too.
+- Actions that attach or move themselves, and abilities that start with a choice, are now offered when "Offer every ability" is off.
+- When each player keeps foundations with different names, you are no longer asked for more than you can keep.
+- In Practice, the AI no longer gets stuck when asked to name a card, and finds more ways to pay for its abilities.
+
 ## 0.2.31
 
 ### 2026-12-30

@@ -4,6 +4,23 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.34
+
+### 2026-12-31
+
+- Fire Kick, Flash Kick, Tiger Style, Rushing Intercept, Monster Dash, Master of Magic and similar cards: "you may ... during the End Phase" is now asked in the End Phase, and only once. Before, you had to decide during the attack.
+- Hunter's Dagger, Armin Arlert, Endlessly Doting, A.K.I., ·B.B. Hood· and others: "if it deals damage" now only counts for the kind of attack the card names. Before, a Throw also gave you what is meant for non-Throw attacks.
+- ·Sniper Joe·: all block modifiers now get +2, as he says.
+- Daredevil now changes the attack's speed when it returns to your hand.
+- Venomous Dagger Slash, Shadow Blade Shuriken and other cards that do something as they leave now also do it when they go to a hand, a deck or the momentum. Drunken Fist Master does what it says when it is flipped.
+- ··Astaroth·· can now respond when you commit a face down foundation to pass the check. It counts as 0.
+- Li Long's Conditioning: the second card is now a checked card. It no longer counts as milled or as a change to the check.
+- Charlie***: a block he negates no longer blocks the attack.
+- Temporary Being: both players now discard a card, not only you.
+- Intense Stare now needs at least 1 card discarded.
+- A die roll no longer counts as checking a card.
+- The battle log now names die rolls, the second card of a check, and foundations that are already frozen.
+
 ## 0.2.33
 
 ### 2026-12-31

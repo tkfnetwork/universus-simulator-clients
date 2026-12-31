@@ -18,36 +18,37 @@ You bring the deck: build it on tcgs.io or import one you already have. Card art
 - **One button to a fight.** Play now drops you into a match with the next challenger. Rather pick your opponent? The open games list fills itself in live. Got a friend in mind? Host a private game and send them the code.
 - **An arena that hits back.** Every match opens with your characters squaring off in a versus intro. Checks slam down, hits land, the crowd flashes, and Victory or Defeat slams in in paint.
 - **Never lose the thread.** The window wheel names the window you are in, points at whoever has the next move and says what is being asked of you.
+- **Always the newest version.** When a new one is out, the game fetches it from the menu and restarts by itself.
 - **Easy on older machines.** A Low graphics setting and a capped frame rate keep modest hardware in the fight, and every menu and choice stays readable right down to 1280x720.
 
 ## Downloads
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 72 MB | 2026-12-31T11:19Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-12-31T11:20Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 74 MB | 2026-12-31T11:20Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-12-31T11:19Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 72 MB | 2026-12-31T15:55Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2026-12-31T15:56Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 74 MB | 2026-12-31T15:57Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2026-12-31T15:56Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Want to be sure you got the right file? Check your download against what was built:
 
 ```
-4149bc305f7d1c0bb1cef11bd0b0da9cab254359ada0f43e1d33d47f63beb3ca  linux.zip
-11d41f4adc67270e4bbdd368fb5228ab50f1b3e8810cd426c5d4d63c3247caa4  macos-arm64.zip
-ba6ababa6cfda620dcb91f0c6e2e131633acad790ad7f5b0aec8d16f1a8ffb28  macos-x86_64.zip
-b8ea6bdda6371a3a999ee1e4252eca5f1ec84a04aea81fe070785a251102a9bd  windows.zip
+22a912bbf5c116219e89a8ac4ef217237d86dedace726ba2c70327f7cf3e72e2  linux.zip
+9cf590b9933a589c2bdd768b203016f2a190b8b65ad4d0c4c2e756e9e09f9192  macos-arm64.zip
+895fd1d82fb41c45994b807eaf06d1e52703d407f14ce66bb525dc377b627e41  macos-x86_64.zip
+8c20eab1ecfa1714c5fc3e312ec3d6fe0367a5f018165757c1109707682a2058  windows.zip
 ```
 
 ## What is in each build
 
 | Platform | Version | Engine | Channel | Relay | API | Built-in deck |
 | --- | --- | --- | --- | --- | --- | --- |
-| linux | 0.2.35 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
-| macos-arm64 | 0.2.35 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
-| macos-x86_64 | 0.2.35 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
-| windows | 0.2.35 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| linux | 0.2.36 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| macos-arm64 | 0.2.36 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| macos-x86_64 | 0.2.36 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| windows | 0.2.36 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
 
 Curious what is new? What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
 
@@ -91,6 +92,11 @@ which is every Mac from late 2020 onwards; macos-x86_64 is for an Intel Mac.
 The Apple menu, then About This Mac, names the chip. The wrong one will not
 start, and it fails in a way that looks like the block below rather than like
 the mismatch it is.
+
+
+Move the app to your Applications folder before you open it the first time.
+macOS runs an app out of a hidden copy as long as it sits where it was
+unpacked, and from there the game cannot update itself.
 
 
 macOS will refuse to open this the first time. That is expected, and it is not

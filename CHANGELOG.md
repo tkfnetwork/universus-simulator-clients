@@ -4,6 +4,28 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.36
+
+### 2026-12-31
+
+- The game now updates itself. When a new version is out, the menu says "Updating", fetches it and restarts by itself, so everyone plays on the same version. It never happens during a match or in Practice.
+- Most updates are a few MB instead of the whole game.
+- If an update fails, your game stays as it was: try again, open the download page, or play Practice meanwhile.
+- Get this version from the download page one last time. From here on the game does it for you.
+- When a card rolls a die, you now see the die roll across the board and land on its number, for your rolls and your rival's.
+- Attacks that are not played, such as Multiple copies and the two from Beauregard Lionett, Expositor, now let you choose what they attack when your rival has a backup. You choose for each one as it starts.
+- Bastet and other cards that raise a difficulty while they are ready: when the card commits for its ability or leaves during a check, its bonus no longer counts for that check.
+- Hugo*** now searches for as many foundations as his hand size lets you draw. The second player's extra card on the first turn is drawn as usual.
+- Primitive Instinct: a block that fails its check stays in your discard pile.
+- Fatality only stops its own damage. As a block it no longer takes the damage away from the attack it blocks.
+- Most Trusted Assassin, Matador Turn, Curse of Corruption, The White House and others that speak of playing "attack cards" or "action cards" now count cards played as blocks too.
+- Hell Guardian and Training With Gunhead now look at the check of the attack, not their own.
+- ·B.B. Hood· now draws only when the damage dealt is at least double.
+- With several copies of Li Long's Conditioning, a check is still two cards.
+- The Ancient, Rebirth, ·::: Chun-Li :::·, and Master of Magic together with Brute Strength no longer act on the wrong card or twice.
+- Cards that answer what an ability of your rival could do, such as Impenetrable Defense, Chasing the Fight Money and Big Cyclone, now hear many more of them.
+- The battle log now says "discards" where the card does, names a card chosen to be played later, and says when a draw or an addition to momentum is cancelled.
+
 ## 0.2.35
 
 ### 2026-12-31

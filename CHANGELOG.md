@@ -4,6 +4,30 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.37
+
+### 2026-12-31
+
+- A reversal now gets its own moment: the board dims, the card turns and "REVERSAL!" lands. With Reduced motion on, or Screen shake off, only the word fades in and out.
+- A reversal can now attack a backup, and so can a block that is played again as an attack: you choose the target as you play it.
+- Charring Flurry, Tsuji Hayate, ·Kevin Broberg· and others that commit and freeze a card now freeze a committed one when your rival has none ready.
+- Power of the Edge, Present Mic (II), Fade, Yoga Teleport and others that cancel the effects of a card now also stop what an action does.
+- Cody***, Power of the Edge and Seong Mi-na. now also answer a block made with an attack card, and the first two one made with an action card.
+- ·Gill· and other cards that count printed keywords count a keyword with a number, such as Stun: 1, once.
+- Fancy Feast no longer asks: your next card with "Cat" in its name gets whichever bonus fits how you play it.
+- Inhuman Senses now saves your attack from more cards, also right after you play it.
+- Vicious, Spinning Bird Kick EXTRA and Inner Circle now go by the health printed on the character.
+- When a card makes you block with a certain card, such as Zephyros Wheel or Screw Pile Driver, that block is now played by itself.
+- Gadget Belt no longer answers an ability that only lets you choose to discard.
+- A card played face down as a copy of another card, as with 00101.01101.00001.01111 or Doppelgang, now does what that card says to itself, such as going back to your hand after it deals damage.
+- Abilities that answer a card being added to momentum now also answer such a copy.
+- A card an effect has you play later, such as the one you pick for Come to the Aid, can no longer be used for anything else first, the reversal Hazan Shu plays is now your one reversal to that attack, and the battle log says so when such a card cannot be played after all.
+- An action you copy with Doppelgang or ··Ash·· is now what you play next when you can play its Form ability. A Doppelgang copy without one waits for its other abilities this turn, and the battle log says so when it cannot be played at all.
+- Soul Harvest no longer shows your rival's hand or searches their deck when it had no momentum to remove.
+- Irrevocably Changed is now only offered when you have a Reversal in your card pool, and Field of Storms when there is an attack played as a Reversal.
+- The battle log now says who put a card on top of a discard pile, which revealed card was chosen, and what a hand size has become.
+- Mac: after an update the game starts again with every option it was started with.
+
 ## 0.2.36
 
 ### 2026-12-31

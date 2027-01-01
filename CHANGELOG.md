@@ -4,6 +4,121 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.40
+
+### 2027-01-01
+
+- The game no longer stops when a card uses the numbers of a hidden card it just removed or discarded, such as Oicho Throw or ·Jivatma ·, while a card that may answer it is in play, such as Blood Rivalry or Tendon Strength.
+- When you search your deck for a certain kind of card, the card you find is now always shown to your rival, as the rules ask, such as with You Must Defeat Sheng Long… and Uraraka's Encouragement.
+- "For each copy of it in your card pool" now counts the attack itself and its Multiple copies, as on Jumping Shotei, One Too Many and Prelude to Madness. Cards that say "other copy" still leave the attack out.
+- "Your attack" on a card played during your rival's attack no longer reaches the rival's attack: Haughty, Test Your Might, Shitenketsu, Devil Gene and Solitary Assassin.
+- Violent Past now sacrifices the cards it built at the end of the Combat Phase it was played in, also when that is your rival's.
+- You Have No Rhythm!, Knows her Objective and Calling from the Shadow are no longer offered against an ability that only says which way up a card is added to momentum.
+- An attack earlier in the card pool is now asked for the speed and damage it had, not the ones printed on it, as on Senjo Shu, Pure Violence, Backslash and Kilik·.
+- Protecting the Protector, Shitenketsu and cards like them are no longer offered when your rival only removes, seals or discards their own attack.
+- "This attack" on Hawks and Light-footed Stance now means the attack going on, also when it is your rival's.
+- Dragon's Flame, Antique Music Box and Tenraiha now count every card their X asks for. They only counted cards with the All symbol.
+- Cards that look for a word in a name now need that exact word. Hardened Blitz no longer counts All Fired Up for "Red", Heroic Aspirations no longer hears Face Smasher for "Smash", and Bellow of Rage no longer finds Encouragement.
+- Undefeated can no longer be used when the attack itself is the only attack in your card pool.
+- Scourge of Zeus now gives +2 damage to the attacks you play after it, not to itself.
+- Street Baller now lets your rival draw up to their hand size when their hand is empty.
+- Rekkashinken now also counts keywords the chosen card was given.
+- You are no longer asked to pay to cancel an ability, such as Fates Intervene, when you have nothing to pay with.
+- :: Dhalsim :: now only builds a foundation or asset you could normally play.
+- The battle log now names the card an effect holds in place or takes the abilities from, such as with Deadly Needle, Decaying Palm Slam, Chronostasis and Pacific Gifts. A face down card is named to its own player only.
+- The battle log now says when a player gains no health because they are already at full health.
+- The battle log now says who named a keyword with The Greatest Joy. Your rival's choice was told as yours, and yours as theirs.
+- Tendon Strength no longer reports itself in the battle log every End Phase while it has no tokens.
+- A card marked for one character, such as "Ryu Only" on Shakunetsu Hadoken, can no longer be played by anyone else, neither as a form nor as a block. The same goes for about 200 older cards. Olcadan. can still play other characters' attacks and assets, as it says.
+- Japan's Best! now also raises the Breaker of the cards you block with, not only of your attacks.
+- Give Me Your Best Shot and Barrier Shield now give Breaker: 2 to the next card you play even when it is a block.
+- "After the damage (or speed) of an attack is reduced" now answers every way of lowering it: setting it to a number, returning it to the printed number, switching speed and damage, and lowering it as a cost, such as Enkidu's Grief. Before, only a minus counted. Cards such as Unrelenting Brute, Adapting the Plan, Olympic Boxer, Siegfried:. and Arrogant and Insolent use it. Cards that say "penalty", such as Choosing A Hero Name, still need a minus.
+- "After an attack's speed or damage is increased" works the same way, as on ··Kaden··, Telekinetic Mastery and Stalking Her Prey.
+- "After an attack's speed or damage is modified" now hears every change too, as on Hawks, Tiger, Suited Up, Kula* and ·Anakaris·. Hawks can answer their own switch of speed and damage.
+- Tiger and JP, Regal Businessman can now use their Twice per Enhance Step Response only twice, as printed. It had no limit before.
+- Explosive Salvo now also answers when you reduce the damage of your attack yourself.
+- "X equals that bonus" now counts only the speed, or only the damage, when one effect changes both, as on Dust in the Wind, Yamatadamashi and Snap Kick.
+- A card that is unsealed can use its once per turn abilities again, as the rules say.
+- "That has not been readied (or unflipped) this turn" no longer holds back a card that left play and came back, as on Red Triangle Green Triangle and Sergei Dragunov.
+- Health that becomes a set number or is returned to its maximum is no longer health gained or lost, so it does not set off cards that answer that, as on Reina, Replenishment and · Hsien-Ko ·. The battle log now says what the health is.
+- Superfly, Malicious Mutant now counts the foundations your rival committed when it is used on your rival's attack.
+- League Handler and All Smiles now count this Combat Phase only, not the whole turn.
+- Blessed, Breakfast, Huge Wrestling Army and Instinctive Sword Swinging no longer go off when you block with them. They ask for a foundation played, and a block is not one.
+- Jet Vulcan Punch now counts only cards that have both the Fire and the Good symbol.
+- "You have sacrificed, destroyed, removed or revealed a card" now goes by whose card it was, as the rules say, also when the other player's effect asked for it. Crossing Enemy Lines, Golden Destruction and Erwin Smith, 13th Commander of the Survey Corps now hear it when your rival makes you do it, and Charging In no longer counts a foundation your rival lost.
+- "After your rival removes cards" now also answers when your own effect makes them, as on Zhao Daiyu·· and Inner Struggle.
+- Dorian's Lute and Interview Specialty now count a card you revealed to pay a cost.
+- Cold and Calculating now also answers when your foundations are frozen or sealed, not only when they are committed.
+- Female Titan's Roundhouse Kick now gives +1 damage for each momentum you spent. It gave nothing before.
+- Jaguar Sprint now looks past face down cards to the nearest face up card before it in your card pool.
+- Psycho, Shadow, Party, Item and Stance now count as keywords, as they are printed. You can name them with Seize Opportunity and cards like it, and cards that count keywords count them.
+- Ritual Magic now makes the player whose card was removed also remove the top card of their own deck, whoever's effect it was.
+- True 100% Unleashed now stays removed from the game when you use its own response while blocking with it. It came back to your card pool.
+- Cards that answer what a rival's ability does, such as Impenetrable Defense, Icy Blade, Hard Rock Witch and Scales of Juno, now go by everything that ability could do. They missed some abilities and answered others they should not.
+- What a player pays to cancel an ability now counts as a cost they paid. Endless Determination and Partners in Crimefighting answer it, and Battle Plan and Cold and Calculating do not.
+- While foundations cannot be destroyed, a rival can no longer destroy one to cancel an ability.
+- Cabal's Ruin no longer gains a counter from an attack on one of your backups.
+- Caught Misbehaving and Rules Stickler now also answer a foundation your own effect made your rival build.
+- Dragonfly Slash now also answers an Enhance ability on a card that counts as an asset, such as Mechazoid.
+- This Is My Chance!! now still lets you clear a completely blocked attack when it is not the only attack in your card pool.
+- Porco Galliard and Muscle Armor now check their "if" once, before the first thing they do.
+- "The next attack you play" and "the next card you play" are no longer used up by an attack that was not played, such as a Multiple copy or the ones Beauregard Lionett, Expositor adds.
+- Stun-Baton Thrust now also counts a stunned foundation that has left the stage since.
+- When a card says "do this or that" in a sentence, you now choose once that part is reached, as the rules say. Kilik. and Spear Ryu show you the card first, and your rival answers the ability before your choice is made. Cards that print a list still ask first.
+- Reaping is now discarded together with the blocked attack. It stayed in your card pool.
+- Face down attacks, such as Multiple copies, now count as attacks in your card pool for cards like Execution Technique Third Rite, Armin Arlert and Tri Gravity Beam.
+- A card removed from the game face down no longer stops cards that count your removed attacks, such as Marshall Banana and Intense Heat Blast.
+- The battle log now says when a card was played from your rival's discard pile, and when a search also looks in the discard pile or in every zone.
+- A card that fails its check now counts as discarded, for you and your rival, when it was played from the hand: Aerial Recon, Attitude Selector and other cards that answer a discard hear it, and so does a card with its own "after you discard this card", such as Feral Shriek or Balanced Fighter.
+- A card that discards or removes itself from your hand to pay for its own ability now counts as discarded or removed from your hand.
+- You can now pay with a face down card when an ability discards or removes a card from your rival's card pool, such as Power of Youko, ·Skye Mathers· or Soramitsu Tabe. Your rival's card is shown as it leaves, and counts as a blank card.
+- When a search for a named card could only find a face down card, such as with BAM! and :: Sagat ::, you now still search your deck and shuffle it.
+- Hwang's Protection and Marrying Age now ready a card first, and let you build a foundation only if nothing was readied.
+- "Your next attack" and "the next time you play an attack" now go by the next attack, as the rules say. A play that fails its check uses it up. "Your next attack" also reaches a Multiple copy or another attack that was not played. Jaguar Straight, Strongarm, Impressionable, Shogyusha, Soul Radiance, Detonation Launcher and about 40 other cards use it.
+- Cards that say "reveal the top card, and if it is a certain card, draw it" now count as drawing a card: Aerial Reinforcement, Holy Sweeper and Kazuki*.
+- Skipping the Enhance Step no longer gives the attack Flash, as with Izuku Midoriya, Quirks Unleashed, Shutdown, No Memories and Buster Wolf··. The game now says that the Enhance Step is skipped.
+- The Acid choice of Elemental Orb now needs damage to a character. Damage to a backup does not count.
+- Lucy Heartfilia, Celestial Wizard now seals and turns up the same foundation.
+- Electric Wind God Fist now adds the checked card to your momentum only when it is an attack.
+- Master’s Touch can now freeze and ready your rival's foundations too.
+- Twist Reality and Calling from the Shadow can now answer Roman Cancel.
+- "This Enhance Step" now really ends with that step. What Cryptic Needle, Might Makes Right, Midnight Launcher, Orochi Discovery, Undisputed Ruler, War Between Sisters and Devil Gene set up no longer lasts for the rest of the attack.
+- Thunder Beam, Bunches of Bananas and Exceptional Poise now count only a bonus given in that Enhance Step. Bunches of Bananas also needs your rival to have given it.
+- Hilde* and Lightning Horn now count only the damage taken off in that Enhance Step.
+- With Distraction Destruction, your rival now chooses which foundations they add to their momentum.
+- ·Jeremy Ray· now asks first whether the card goes to the bottom of your deck, and lets you play it only if you said no.
+- ··· Donovan ··· now keeps your card pool as it is for the rest of the Combat Phase, whatever would take a card out of it, not only when you clear cards.
+- ·Nehtali· now only stops the keyword ability you chose from being played in this Enhance Step. The attack lost the keyword altogether.
+- Ukyo* now frees your next Water card of any type. It only worked for attacks.
+- Double Palm Strike no longer gives the next Kick attack Throw. That attack deals half damage if it is completely blocked, as printed.
+- Striving for Perfection now turns the card you choose face up and leaves it so if it is an attack.
+- ···M. Bison··· can now destroy any card in a stage that is not a character or a foundation, such as a backup.
+- Foot Spear now removes a card from the discard pile before your rival discards momentum.
+- Pseudo-Soul Calibur now draws a card only if you discarded one.
+- Turnus Nether Blast, Double Reaver, Vulcan Punch, Solar Flash Dance and Hien Houou Kyaku now answer only the Multiple copies of their own attack.
+- Cards that give more "instead" or "double" now give it once, as one gain, draw or bonus, not as two: Born to Hunt, Hane Ha, Harden, Tenya Iida (II), High Engine Kick, Sakura's Shinku Hadoken, Dual Persona, Dragon Smash, Experienced Combatant, Feet of Fury and Power of the Light.
+- Hyakki Go Tsui now saves your next check to play an attack if it fails by 3 or less. It gave +3 to the check.
+- Always Done First now lets you choose between its two bonuses. It took the higher one.
+- Barbaric now readies its own foundation even though you may ready no others that turn.
+- Self-diagnosis Program now looks at the end of the turn at how much health you lost.
+- Furious Feet of the Phoenix now counts every card your rival used to block.
+- Great Teacher now counts the attacks in your card pool again for each Reversal you play.
+- Cooking Frenzy now compares the symbols of the revealed card.
+- Omega Sword and Elk Shield now makes your rival discard 1 card whenever the attack deals damage or is blocked, also when it is only partly blocked, and never 2.
+- "Loving Father" and You're Finished now look for copies of the attack going on.
+- Zero Gravity Shot and Toru Hagakure (II) now raise your rival's block modifier, as printed. They lowered the check instead, which cards that answer a changed check could hear.
+- An attack you blocked with now counts as an attack in your card pool, as with Capture the Target, Arrows & Daggers and Splatter Drop. Cards that clear an attack from your card pool, such as Dash toward Disaster, can now clear it too.
+- "A foundation you could normally play" now counts the Infinity symbol, on the card and on your character.
+- Nadeshiko, Morning Glories, Trapped in a Nightmare and other cards that ask for "a response ability" no longer pick a card that only says "After ..." without the word Response, such as Forward!.
+- Continuous Research can now also take back a card whose keyword gives it a response, such as Breaker.
+- Lightning Uppercut now stops your rival's character abilities for the Enhance Step only, not for the whole attack.
+- Critical Timing now makes both players take their half of the damage at the same moment.
+- Bushinryu Ninpo now also stops responses to "a card or ability" or "a form" being played, such as Order and Law, when a card was played.
+- Elegant Death Rose now counts printed keywords only, as it says.
+- Righteousness now always changes the attack by 1 when another card adds it to your card pool in the middle of it. It could be skipped before.
+- The battle log now says "sacrifices" for both players when an effect makes each of them sacrifice, as on Unyielding Destruction.
+- The battle log keeps the name of a transformed card, such as Shadow Mage, when its ability removes it and then finds nothing.
+
 ## 0.2.39
 
 ### 2027-01-01

@@ -4,6 +4,55 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.39
+
+### 2027-01-01
+
+- "After the Ready Phase" on older cards now means after the whole Start Phase, so cards that answer it now do so once the turn player has reviewed and drawn, such as ·Huitzil·, Seong Mi-na., ·Slash Man·, ·Oil Man·, Skull Fortress and Spell Circle. Cards that say Ready Step still answer right after it.
+- Figurehead Break now keeps your rival's character committed through your next Start Phase, as printed. It ended as your turn began before.
+- When a card says you may build a card from your hand, such as Greek Fire or Competitive Nature, you can now say yes and still build none, and your hand is never shown. The same goes for your rival's choice.
+- When a card says your rival may discard or reveal a card of theirs, such as Foot Spear, Final Countdown and Flex Your Might, they can now say yes and still choose none.
+- An ability that only changes a check is no longer offered once that check is over.
+- The battle log now says an ability does nothing when its bonus to the next check counts to 0.
+- The battle log no longer says that ··Ulrik·· makes your rival pay for their first enhance when they have already played it.
+- Hero Salute now takes the card before it reaches the top of your deck, so nothing hears it being added there. It is offered for 1 card of yours at a time, also when that card pays a cost.
+- Child Prodigy is now built instead of being discarded, so nothing that answers a discard hears it.
+- The action half of Asylum now doubles the health you gain in one go, instead of a second gain after the first.
+- Web of Fate is now offered only when it is your check that is made again, not your rival's.
+- Determined Pursuit is now offered as soon as your check for an Air card falls short, before you have failed it.
+- Hoping for a Challenge and Willful can now be played from your hand as responses.
+- Together Again now lowers the difficulty of your own block, just before you make its check.
+- Jagged Barrage can now be played from your hand as its response says, and only that card is unblockable, not your next attack.
+- Forsaken now lets you play the revealed reversal from the top of your deck, as a reversal to the attack you blocked. If you do not, it stays there.
+- In Lord Raptor's Clutches now removes the reversal your rival played, not your own attack.
+- ·· Tam Tam ·· now counts only the momentum your rival discards, not the momentum you paid.
+- Kilik. now looks at the last card in your card pool, and the revealed card can be played or discarded.
+- Hyper Dynamite Slam now counts only the attacks in your card pool that dealt damage this turn.
+- Cool and Tough now returns the card that left your momentum to your hand.
+- Kin 1211-Shiki - Yaotome now removes every card it turns face up that is not a foundation, attacks, actions and other characters included, and Quest of Souls takes the one it turns face up back from your discard pile.
+- Prepare to Fight now discards only the copies of the attack you blocked, and Ectoplasm takes back a copy of the attack in progress.
+- Fog Blanket now reads its Combo (3 Speed).
+- A Combo printed for one character now works for that character only, and the card says whose it is: King's Reverse DDT, Ice Pick, Descending Dragon Spear, Alshain Najm, Hiden - Genmu Juon Shikon Sou, Final Dragon Kick, Jet Vulcan Punch, Ninja Cannon: Fury, Bloody Funeral, Fruit Picker, Lightning Uppercut and Phoenix Smasher.
+- Acrobatic Maneuvers now cancels every Desperation ability, and High Spirit Awareness and Taunt The Hero now also answer keywords such as Deadlock Stun.
+- Shadaloo Crime Syndicate can now cancel your rival's third Response of the turn, and any after it. It was never offered before.
+- Cannon Divide can no longer make itself unblockable once you have played another Enhance ability that turn, even one that was canceled.
+- Lead a Simple Life now stops your rival from playing copies of the cards in their own stage, not of the cards in yours.
+- Flowing Strikes now plays the second attack as a reversal, so cards that answer a reversal answer it too.
+- Punishing Onslaught now lets you play another reversal after your reversal deals damage. Before, nothing was played.
+- Pull of the Tides now only answers the third time your rival plays the same ability in a turn, not the fourth or later.
+- League Of Villains Bar no longer counts another version of your own character, such as Chun-Li.. for Chun-Li., as a different character.
+- Motivated now also answers abilities that change check values: Eminence, Ruler of Southtown and Ivy::.
+- ·Gemini Man· and ··Gemini Man·· now build any Gemini Man you block with, and it stays in your stage.
+- Mt. Lady now finds and counts Mt Lady (II) too, and any version of Mt. Lady she builds stays in your stage. You cannot use the abilities of those additional cards or commit them to pass checks, as she says.
+- Psycho Drive now gives :: M Bison :: its extra damage.
+- ·· Rikuo ·· now gets 1 Unblockable counter each time your rival makes an attack of theirs unblockable. Before, one attack could give several, and so could an attack of your rival's that you made unblockable yourself.
+- When a card tells you to attach or play a certain kind of card from your hand, such as Bigfoot Tribe or Tira., you can no longer say you have none while you hold one.
+- When a card makes you take, reveal or play a certain kind of card from your hand and you have none, as with Foul Attitude or Keepers of the Gate, your hand is now shown to your rival until the ability is done. The battle log says so.
+- Warm Wishes, Skull Chopper and ·Vice· now also make players pay when they block with an action card.
+- Mediator now counts action cards you blocked with, and Balanced Stance no longer stops you from blocking with an attack card.
+- A Moment of Rest, Herald of Germania, Fluid Adaptation and Dramatic Monologue now also answer a card played as a block.
+- Ryukyu now looks at the card that was played, also when it is a block, and Pumat Sol, Magical Proprietor now gives the keyword to the card you played, not to your rival's attack.
+
 ## 0.2.38
 
 ### 2027-01-01

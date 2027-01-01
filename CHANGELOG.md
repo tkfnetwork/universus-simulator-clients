@@ -4,6 +4,29 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.38
+
+### 2027-01-01
+
+- A card that says it is added to your momentum face up, such as Gory Stab, now goes there face up when you add it to pay for an ability, as with Family Tradition or ··Ulrik··, so its momentum ability can be used.
+- Covert Intent now discards both card pools first, then each player draws as many cards as they discarded.
+- Special Move now makes your cards 1 harder to play, blocks included, unless you discard 1 momentum first. Before, it took 1 from your check.
+- Master Plan now lets you play one reversal with no check right away. Nothing is left over for a later attack.
+- Izuku Midoriya (III) now gives Breaker: 2 or Stun: 2 to any Kick or Punch card you play, blocks and foundations included.
+- Izuku Midoriya (III) and ··Mega Man·· no longer offer a keyword the card already has.
+
+### 2026-12-31
+
+- The game no longer stops when Spirale Divina adds a card such as Deception Dagger from your rival's hand to their momentum, or when Calming the Mind has one added later: it is added face up, as it says.
+- The battle log now names an attack played face down by what it is played as, for both players: the card it copies, as with Come to the Aid or Hazan Shu, or its printed values. This includes its check, a failed check and its damage.
+- The battle log now says when a copy played with Doppelgang was not played by the end of the turn, and when an ability does nothing because X is 0, as with ·Fire Man· or ·Dr. Wily·. Soul Harvest no longer says it finds no card after it has removed some.
+- A card you block with and may play as a reversal can now also be the other reversal an effect lets you play.
+- If you move a card in your hand while you choose what it attacks as a reversal, it comes forward again when you let go.
+- Psychic Upper: after you name a card type you now make the check of 4 it costs, and the ability does nothing if you fail it.
+- ·Pharaoh Man·'s -1 to your rival's checks during attacks now also counts for the check he makes your rival do.
+- Choke Throw now makes an unmodified check: nothing raises or lowers it, so the number you see is the one that counts.
+- Momo Yaoyorozu (II) now gives her keyword to any Weapon card you play, blocks and foundations included.
+
 ## 0.2.37
 
 ### 2026-12-31

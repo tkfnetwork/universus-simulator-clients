@@ -25,30 +25,30 @@ You bring the deck: build it on tcgs.io or import one you already have. Card art
 
 | Platform | File | Size | Built (UTC) |
 | --- | --- | --- | --- |
-| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 73 MB | 2027-01-01T21:34Z |
-| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2027-01-01T21:35Z |
-| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 74 MB | 2027-01-01T21:35Z |
-| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2027-01-01T21:34Z |
+| linux | [linux.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/linux.zip) | 73 MB | 2027-01-02T01:15Z |
+| macos-arm64 | [macos-arm64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-arm64.zip) | 69 MB | 2027-01-02T01:16Z |
+| macos-x86_64 | [macos-x86_64.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/macos-x86_64.zip) | 74 MB | 2027-01-02T01:16Z |
+| windows | [windows.zip](https://github.com/tkfnetwork/universus-simulator-clients/releases/latest/download/windows.zip) | 79 MB | 2027-01-02T01:15Z |
 
 macOS comes as two downloads, one per processor: **macos-arm64** for Apple Silicon, which is every Mac from late 2020 onwards, and **macos-x86_64** for an Intel Mac. If you are not sure, the Apple menu, then About This Mac, names the chip.
 
 Want to be sure you got the right file? Check your download against what was built:
 
 ```
-da23821573df0008aac8acee731f1693555ee64cf30d9fc13d5f64049a1b9575  linux.zip
-2e8e8a939d06a36fafe17e390fcdedd8e535fc870e27ad6656a5e1e40d891387  macos-arm64.zip
-01d154c6513a5d90f23581bdc20b580981306261be62a10ea59eccbef86195c9  macos-x86_64.zip
-4999a55e1ab5b50c01a47c83cd65338c222330cdea24fc567b087516988038ee  windows.zip
+c6cbbf3a73f95c452bc3164d14dc46ba53a301836a64239810bb57f4ce12c61e  linux.zip
+79a96b8169ebb85d571389c1be623b30bfbbf40e073428365fa010fcfebd869d  macos-arm64.zip
+83c9ca76afa3a75bcf9d940c2071a6ddc9b250aa40e65087ea157184f6d93b4a  macos-x86_64.zip
+e44beb22548f04f55cb65ebc2f25992261f7ba2778328e2c501a99f68bc2e0ce  windows.zip
 ```
 
 ## What is in each build
 
 | Platform | Version | Engine | Channel | Relay | API | Built-in deck |
 | --- | --- | --- | --- | --- | --- | --- |
-| linux | 0.2.40 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
-| macos-arm64 | 0.2.40 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
-| macos-x86_64 | 0.2.40 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
-| windows | 0.2.40 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| linux | 0.2.41 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| macos-arm64 | 0.2.41 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| macos-x86_64 | 0.2.41 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
+| windows | 0.2.41 | 4.8.stable.mono.arch_linux.6b1d9928d | ALPHA | hosted | default | false |
 
 Curious what is new? What changed in each version is in [CHANGELOG.md](CHANGELOG.md). The version a build is stamped with is also written across the bottom of its home screen, in the middle, next to the commit it came from.
 

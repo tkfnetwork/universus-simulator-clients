@@ -4,13 +4,25 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.41
+
+### 2027-01-01
+
+- New: Match history, on the home screen. Every game you finish against another player is kept, with the result, both characters, the format and how long it took. Open one to read its battle log turn by turn, or save the log as a file.
+- If you sign in, new games are saved on your account as well, so you can see them on any computer you play on.
+- Flames of Fame, Too Damn Good!!! and Ibis Minuet no longer discard a card that has already left the card pool, such as a Kubi Ori that went back to your hand. The same goes for cards that discard the attack or the block after it was added to momentum, such as Templar and Jyurakudai.
+- Haohmaru* now gains its health as part of the cost. You can name no more than the health you can still gain, so at full health your attack no longer loses damage for nothing.
+- The battle log now names the card your rival blocked with when that card left the card pool in answer to its own block, such as Holy Purification. It was called "a card".
+- Kulutues* can now be played only by Astaroth, as printed.
+- Nightmare Geese** now also has the Chaos symbol.
+
 ## 0.2.40
 
 ### 2027-01-01
 
 - The game no longer stops when a card uses the numbers of a hidden card it just removed or discarded, such as Oicho Throw or ·Jivatma ·, while a card that may answer it is in play, such as Blood Rivalry or Tendon Strength.
 - When you search your deck for a certain kind of card, the card you find is now always shown to your rival, as the rules ask, such as with You Must Defeat Sheng Long… and Uraraka's Encouragement.
-- "For each copy of it in your card pool" now counts the attack itself and its Multiple copies, as on Jumping Shotei, One Too Many and Prelude to Madness. Cards that say "other copy" still leave the attack out.
+- A bonus "for each copy of" your attack in your card pool now counts the attack itself and its Multiple copies, as on Jumping Shotei, One Too Many and the damage bonus of Prelude to Madness. Cards that say "other copy" still leave the attack out.
 - "Your attack" on a card played during your rival's attack no longer reaches the rival's attack: Haughty, Test Your Might, Shitenketsu, Devil Gene and Solitary Assassin.
 - Violent Past now sacrifices the cards it built at the end of the Combat Phase it was played in, also when that is your rival's.
 - You Have No Rhythm!, Knows her Objective and Calling from the Shadow are no longer offered against an ability that only says which way up a card is added to momentum.

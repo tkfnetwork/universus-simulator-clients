@@ -4,6 +4,14 @@ What changed in each build of the Universus Simulator client, newest first.
 
 The version you are running is written across the bottom of the home screen, in the middle.
 
+## 0.2.42
+
+### 2027-01-02
+
+- A game no longer starts with an empty board when you have two copies of the game in different folders and one of them has just updated.
+- The health heart on a backup now stays with its card. It no longer shows on top of the next card when that card overlaps the backup. The same goes for the block number on a card in your hand.
+- Psycho Punisher now has its own picture. It was shown with the picture of Psycho Hammer.
+
 ## 0.2.41
 
 ### 2027-01-01

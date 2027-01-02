@@ -1,4 +1,4 @@
-linux	76073586	c6cbbf3a73f95c452bc3164d14dc46ba53a301836a64239810bb57f4ce12c61e	2027-01-02T01:15Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.41	daf80fa	1798851108
-macos-arm64	72436673	79a96b8169ebb85d571389c1be623b30bfbbf40e073428365fa010fcfebd869d	2027-01-02T01:16Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.41	daf80fa	1798851108
-macos-x86_64	77392905	83c9ca76afa3a75bcf9d940c2071a6ddc9b250aa40e65087ea157184f6d93b4a	2027-01-02T01:16Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.41	daf80fa	1798851108
-windows	83241939	e44beb22548f04f55cb65ebc2f25992261f7ba2778328e2c501a99f68bc2e0ce	2027-01-02T01:15Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.41	daf80fa	1798851108
+linux	76073421	e9ee1769a66d3e0509c68c45bcc9e583423e132542e82e227fc113ab716d8a94	2027-01-02T09:31Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.42	974dafe	1798880630
+macos-arm64	72437772	67a3c71bac840655385d6721306f0c96ce6fb8300117e0bccc7055accf1a7859	2027-01-02T09:32Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.42	974dafe	1798880630
+macos-x86_64	77394054	86da77f4d952bade27d9a4675f7d9b733acfb7271514518a86309fc04642c3f2	2027-01-02T09:32Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.42	974dafe	1798880630
+windows	83250068	cab62a9c5d1fdc6751e5a591623db42145884655915751bb2246dd7a1c80c7fd	2027-01-02T09:31Z	4.8.stable.mono.arch_linux.6b1d9928d	restricted	ALPHA	hosted	default	false	0.2.42	974dafe	1798880630
